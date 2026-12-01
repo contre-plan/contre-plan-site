@@ -260,13 +260,47 @@
       });
     });
   }
+  /* ---------- Rétractation en ligne : saisie, récapitulatif, « Confirmer la rétractation » ---------- */
+  function retractation() {
+    var f = document.getElementById('cp-retract'); if (!f) return;
+    var saisie = f.querySelector('.cp-retract-saisie'), recap = f.querySelector('.cp-retract-recap'), st = f.querySelector('.cp-depot-st'),
+      ok = f.querySelector('.cp-retract-ok'), secours = f.querySelector('.cp-retract-secours'), noms = ['nom', 'contrat', 'email'];
+    function val(n) { return f.elements[n].value.trim(); }
+    function dire(t, e) { st.className = 'cp-depot-st' + (e ? ' err' : ''); st.textContent = t; }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (saisie.hidden) return;
+      var faux = noms.filter(function (n) { return n === 'email' ? !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val(n)) : !val(n); });
+      noms.forEach(function (n) { f.elements[n].removeAttribute('aria-invalid'); });
+      if (faux.length) { f.elements[faux[0]].setAttribute('aria-invalid', 'true'); f.elements[faux[0]].focus(); return dire(faux[0] === 'nom' ? 'Indiquez vos nom et prénom.' : faux[0] === 'contrat' ? 'Indiquez la commande concernée.' : 'Vérifiez votre adresse e-mail.', true); }
+      noms.forEach(function (n) { recap.querySelector('[data-r="' + n + '"]').textContent = val(n); });
+      dire(''); saisie.hidden = true; recap.hidden = false; recap.focus();
+    });
+    f.querySelector('.cp-retract-mod').addEventListener('click', function (e) { e.preventDefault(); recap.hidden = true; saisie.hidden = false; secours.hidden = true; ok.disabled = false; dire(''); f.elements.nom.focus(); });
+    ok.addEventListener('click', function () {
+      ok.disabled = true; secours.hidden = true; dire('Envoi…');
+      fetch(f.getAttribute('data-url'), { method: 'POST', body: JSON.stringify({ action: 'retractation', nom: val('nom'), contrat: val('contrat'), email: val('email'), site: f.elements.site.value }) })
+        .then(function (x) { return x.json(); }).then(function (d) {
+          /* Seule une réponse portant « retractation » vaut réception. */
+          if (!d || !d.ok || !d.retractation) throw new Error();
+          recap.hidden = true;
+          dire('Rétractation reçue le ' + d.retractation + ' (heure de Paris). Un accusé de réception est envoyé à ' + val('email') + ' : pensez à regarder vos courriers indésirables.');
+        }).catch(function () {
+          ok.disabled = false;
+          var corps = 'Je vous notifie ma rétractation du contrat ci-dessous.\nNom et prénom : ' + val('nom') + '\nCommande : ' + val('contrat') + '\nE-mail : ' + val('email');
+          secours.querySelector('a').href = 'mailto:contact@contre-plan.com?subject=R%C3%A9tractation&body=' + encodeURIComponent(corps);
+          secours.hidden = false;
+          dire('La confirmation en ligne n\'a pas abouti. Envoyez votre déclaration par e-mail avec le bouton ci-dessous (message déjà rempli).', true);
+        });
+    });
+  }
   /* ---------- Accueil : bouton « Une question ? » affiché seulement après le haut de page ---------- */
   function attente() {
     if (!document.querySelector('.hero2')) return;
     var b = document.body; function f() { b.classList.toggle('cp-attente', scrollY < innerHeight * 0.6); }
     f(); addEventListener('scroll', f, { passive: true });
   }
-  function start() { test(); slider(); calc(); bar(); copy(); when(); order(); depot(); attente(); }
+  function start() { test(); slider(); calc(); bar(); copy(); when(); order(); depot(); retractation(); attente(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 
   (function () {

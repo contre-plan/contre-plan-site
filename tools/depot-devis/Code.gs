@@ -49,6 +49,8 @@ function doPost(e) {
   try {
     var d = JSON.parse(e.postData.contents);
 
+    if (d.action === 'retractation') return retractation(d);
+
     // Champ piège invisible : un humain le laisse vide.
     if (d.site) return reponse({ ok: true, ref: 'CP-0' });
 
@@ -112,6 +114,56 @@ function doPost(e) {
     console.error(err);
     return reponse({ ok: false, erreur: "Le dépôt n'a pas fonctionné. Vous pouvez envoyer votre devis par e-mail." });
   }
+}
+
+/** Rétractation en ligne (article L221-21 du Code de la consommation) : prévient Contre-Plan puis envoie au client
+ *  un accusé de réception avec la date et l'heure. La réponse « ok » n'est donnée que si les deux e-mails sont partis. */
+function retractation(d) {
+  var echec = { ok: false, erreur: "La rétractation en ligne n'a pas abouti." };
+  try {
+    if (d.site) return reponse(echec);   // champ piège : jamais de faux « reçu »
+    var email = String(d.email || '').trim().slice(0, 120);
+    var nom = ligne(d.nom, 120), contrat = ligne(d.contrat, 200);
+    if (!/^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]{2,}$/.test(email) || !nom || !contrat) return reponse(echec);
+    // Limites contre les envois en masse (compteurs séparés de ceux des dépôts).
+    var cache = CacheService.getScriptCache();
+    var cleH = 'r-' + Utilities.formatDate(new Date(), 'Europe/Paris', 'yyyyMMddHH'), cleE = 'r-' + email.toLowerCase();
+    var nH = Number(cache.get(cleH) || 0) + 1, nE = Number(cache.get(cleE) || 0) + 1;
+    if (nH > 20 || nE > 3) return reponse(echec);
+    cache.put(cleH, String(nH), 3700); cache.put(cleE, String(nE), 21600);
+
+    var maintenant = new Date();
+    var quand = Utilities.formatDate(maintenant, 'Europe/Paris', 'dd/MM/yyyy') + ' à ' + Utilities.formatDate(maintenant, 'Europe/Paris', 'HH:mm:ss');
+    var declaration = ['Je vous notifie ma rétractation du contrat ci-dessous.', 'Nom et prénom : ' + nom, 'Commande : ' + contrat,
+      'E-mail pour l\'accusé de réception : ' + email, 'Envoyée le ' + quand + ' (heure de Paris)'].join('\n');
+
+    MailApp.sendEmail({ to: NOTIF, replyTo: email, subject: 'RÉTRACTATION reçue le ' + quand,
+      body: declaration + "\n\nÀ faire : arrêter l'analyse si le rapport n'est pas livré, vérifier les conditions (article 6 des CGV) et rembourser via Stripe au plus tard 14 jours après cette date." });
+    MailApp.sendEmail({ to: email, replyTo: NOTIF, name: 'Contre-Plan', subject: 'Accusé de réception de votre rétractation',
+      body: ['Bonjour,', '', 'Contre-Plan a bien reçu la déclaration suivante :', '', declaration, '',
+        "Cet accusé confirme la réception et sa date. Les effets de la rétractation et le remboursement suivent l'article 6 des conditions de vente (https://contre-plan.com/cgv.html#retractation).", '',
+        "Si vous n'êtes pas à l'origine de ce message, répondez simplement à cet e-mail.", '',
+        'Contre-Plan, entreprise individuelle · SIRET 132 070 426 00029 · ' + ADRESSE + ' · contact@contre-plan.com'].join('\n') });
+
+    // Pas de rappel de paiement après une rétractation qui cite la référence du dépôt.
+    try {
+      var m = contrat.toUpperCase().match(/CP-\d{8}-[A-Z0-9]{4}/);
+      if (m) {
+        var props = PropertiesService.getScriptProperties(), dep = JSON.parse(props.getProperty('dep_' + m[0]) || 'null');
+        if (dep && String(dep.email).toLowerCase() === email.toLowerCase()) { dep.relance = Date.now(); props.setProperty('dep_' + m[0], JSON.stringify(dep)); }
+      }
+    } catch (x) { console.error(x); }
+
+    return reponse({ ok: true, retractation: quand });
+  } catch (err) {
+    console.error(err);
+    return reponse(echec);
+  }
+}
+
+/** Texte d'un champ sur une seule ligne, sans lien (l'accusé part vers l'adresse saisie dans le formulaire). */
+function ligne(v, max) {
+  return String(v || '').replace(/[\u0000-\u001f]+/g, ' ').replace(/(https?:\/\/|www\.)\S+/gi, '[lien retiré]').trim().slice(0, max);
 }
 
 function doGet() {
@@ -420,7 +472,7 @@ function texteConfirmation(s, ref, dep) {
   }
   }
   L.push('', 'VOTRE DROIT DE RÉTRACTATION');
-  L.push("Vous pouvez vous rétracter pendant 14 jours à compter de la commande, sans avoir à vous justifier, en répondant à cet e-mail ou avec le formulaire ci-dessous. Si le travail a commencé à votre demande, vous payez seulement la part déjà réalisée. Une fois le rapport ou l'avis livré, le droit de rétractation ne peut plus être exercé (articles L221-18, L221-25 et L221-28 du Code de la consommation, article 6 des conditions de vente).");
+  L.push("Vous pouvez vous rétracter pendant 14 jours à compter de la commande, sans avoir à vous justifier, en ligne sur https://contre-plan.com/retractation.html (« Renoncer au contrat ici »), en répondant à cet e-mail ou avec le formulaire ci-dessous. Si le travail a commencé à votre demande, vous payez seulement la part déjà réalisée. Une fois le rapport ou l'avis livré, le droit de rétractation ne peut plus être exercé (articles L221-18, L221-25 et L221-28 du Code de la consommation, article 6 des conditions de vente).");
   L.push('', 'Formulaire de rétractation (à compléter et renvoyer seulement si vous souhaitez vous rétracter) :');
   L.push("À l'attention de Contre-Plan, " + ADRESSE + ', contact@contre-plan.com :');
   L.push('Je vous notifie par la présente ma rétractation du contrat portant sur la prestation de services ci-dessous :');
