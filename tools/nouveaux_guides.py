@@ -223,7 +223,7 @@ JOB_PAGES.append(dict(
 <h2>Les points à retrouver sur le devis</h2>
 <ul><li><b>Le tableau électrique</b> : type, nombre de rangées, et au moins 20 % de place libre pour les évolutions en maison individuelle. En neuf ou en rénovation complète, il doit être placé dans une gaine technique logement, manettes entre 0,90 et 1,80 m du sol.</li>
 <li><b>Les interrupteurs différentiels 30 mA</b> : au moins deux, avec leur type. Le type A est exigé pour la plaque de cuisson et le lave-linge. Une borne de recharge a son propre différentiel, dont le type dépend du modèle de borne.</li>
-<li><b>Les circuits spécialisés</b> : plaque, four, lave-linge, lave-vaisselle, chauffe-eau, et le cas échéant pompe à chaleur ou borne de recharge.</li>
+<li><b>Les circuits spécialisés</b> : plaque, four, lave-linge, lave-vaisselle, chauffe-eau, et le cas échéant pompe à chaleur ou borne de recharge. Si le linge se lave dans la salle de bain, voyez <a href="guide-lave-linge-seche-linge-salle-de-bain.html">où placer les deux machines</a>.</li>
 <li><b>Le nombre de prises et de points lumineux par pièce</b>, plutôt qu'un total global.</li>
 <li><b>La prise de terre</b> et sa mesure, et la liaison équipotentielle de la salle de bain.</li>
 <li><b>Les saignées, rebouchages et finitions</b> : qui les fait, et sont-ils compris ?</li></ul>
