@@ -214,6 +214,7 @@ LINKS = {
     'guide-annuler-devis-signe-retractation': [(SP + "F23224", "Démarchage à domicile : règles à respecter"), (SP + "F2434", "Crédit affecté")],
     'guide-reception-travaux-reserves': [(SP + "F2958", "Garanties après la réception des travaux")],
     'guide-artisan-retard-chantier-que-faire': [(SP + "F2533", "Devis et contrat avant des travaux"), (SP + "F1736", "Conciliateur de justice"), ("https://www.inc-conso.fr/content/vous-mettez-en-demeure-un-artisan-de-terminer-les-travaux", "Mettre en demeure un artisan de terminer les travaux (INC)")],
+    'guide-lave-linge-seche-linge-salle-de-bain': [("https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "Les normes électriques de la salle de bains (Promotelec)"), ("https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Qualite-Reglementaire-D01-VMC-Simple-Flux-Autoreglable-Hygroreglable-Types-A-B-AQC.pdf", "Fiche VMC simple flux (Agence qualité construction)"), ("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
     'guide-artisan-injoignable-apres-acompte': [(SP + "F31187", "Acompte, arrhes, avance : quelles différences ?"), (SP + "F47157", "SignalConso : signaler un problème avec un professionnel"), (SP + "F1520", "Escroquerie : que faire, porter plainte")],
     'guide-mentions-obligatoires-devis': [(SP + "F2533", "Devis et contrat avant des travaux"), ("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
     'guide-acompte-paiement-devis-travaux': [(SP + "F31187", "Acompte, arrhes, avance : quelles différences ?"), ("https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vente-hors-etablissement-soyez-vigilant", "Vente hors établissement (DGCCRF)")],
@@ -429,7 +430,7 @@ article("guide-oublis-devis-salle-de-bain",
 <p>Une douche à l'italienne demande une pente vers le siphon ou le caniveau, et parfois de décaisser la dalle ou de rehausser le sol. Vérifiez que le type d'évacuation, sa position et la création de la pente sont prévus.</p>
 <p>Côté alimentation, le devis doit préciser si les tuyaux sont refaits et en quel matériau (multicouche, PER, cuivre), et prévoir des <strong>robinets d'arrêt accessibles</strong> pour chaque appareil. Une fois la faïence posée, ce qui n'a pas été prévu derrière ne se rattrape plus.</p>
 <h2>5. L'électricité de la pièce</h2>
-<p>La salle de bain est découpée en <strong>volumes de sécurité</strong> autour de la douche et de la baignoire, avec des règles strictes sur ce qu'on peut y installer (norme NF C 15-100). Déplacer un point lumineux, ajouter un sèche-serviettes ou une prise pour le lavabo, c'est de l'électricité : si ce n'est pas sur le devis, ce sera un avenant.</p>
+<p>La salle de bain est découpée en <strong>volumes de sécurité</strong> autour de la douche et de la baignoire, avec des règles strictes sur ce qu'on peut y installer (norme NF C 15-100). Déplacer un point lumineux, ajouter un sèche-serviettes ou une prise pour le lavabo, c'est de l'électricité : si ce n'est pas sur le devis, ce sera un avenant. Si les machines vont dans la pièce, vérifiez aussi <a href="guide-lave-linge-seche-linge-salle-de-bain.html">où placer le lave-linge et le sèche-linge</a>.</p>
 <h2>6. La ventilation</h2>
 <p>Sans extraction d'air, l'humidité abîme les joints, la peinture et favorise les moisissures. Si la pièce n'a pas de bouche de VMC ou d'aérateur, ou si l'existant est déplacé, le poste doit apparaître.</p>
 <h2>7. Les finitions</h2>
@@ -850,6 +851,71 @@ article("guide-artisan-injoignable-apres-acompte",
 <p style="font-size: 15px !important; color: #5b6784 !important;">Article d'information générale, à jour au 4 novembre 2026, qui ne remplace pas un conseil juridique. Sources : articles L216-1, L216-6 et L216-7 du Code de la consommation (legifrance.gouv.fr), service-public.gouv.fr (devis et contrat avant des travaux ; acompte, arrhes, avance : quelles différences ? ; porter plainte ; escroquerie), entreprendre.service-public.gouv.fr (liquidation judiciaire d'une société), annuaire des entreprises de l'État, SignalConso (DGCCRF), articles L214-1 à L214-3 du Code de la consommation.</p>''',
  7, date="2026-11-04")
 
+article("guide-lave-linge-seche-linge-salle-de-bain",
+ "Lave-linge et sèche-linge dans la salle de bain : où ?",
+ "Lave-linge et sèche-linge dans la salle de bain : où les placer ?",
+ "Lave-linge et sèche-linge dans la salle de bain : où les placer ? Volumes électriques, règle des 60 cm, circuits dédiés et lignes à exiger sur votre devis.",
+ "Vous voulez un lave-linge et un sèche-linge dans la salle de bain et vous cherchez où les placer : commencez par les sortir des volumes 0, 1 et 2 autour de la douche ou de la baignoire. Réglez ce point sur le plan avant de signer, parce qu'un circuit ou une évacuation oubliés coûtent cher à rattraper une fois la faïence posée.",
+ '''<h2>Lave-linge et sèche-linge dans la salle de bain : où les placer ?</h2>
+<p><strong>Hors volume.</strong> En pratique, avec une baignoire ou une douche à receveur, cela veut dire à plus de 60 cm du bord, tant qu'aucune paroi reconnue par la norme ne modifie le tracé. Si cette place existe, les deux machines peuvent rester dans la pièce, avec la bonne alimentation. Si elle n'existe pas, il faut revoir le plan ou les mettre ailleurs.</p>
+<p>La série de normes NF C 15-100, qui encadre les installations électriques, découpe la pièce autour du point d'eau. Promotelec et Legrand la présentent ainsi.</p>
+<ul>
+<li><strong>Volume 0 :</strong> l'intérieur de la baignoire ou du receveur. Pas de machine.</li>
+<li><strong>Volume 1 :</strong> au-dessus de la baignoire ou du receveur, en principe jusqu'à 2,25 m de haut. Pas de machine.</li>
+<li><strong>Volume 2 :</strong> une bande de 60 cm autour du volume 1, sur la même hauteur. Lave-linge, sèche-linge et prises de courant classiques y sont interdits. La prise rasoir spéciale fait exception, elle ne sert pas à brancher une machine.</li>
+<li><strong>Hors volume :</strong> le reste de la pièce. Les machines y sont admises.</li>
+</ul>
+<p>Un indice de protection contre l'eau élevé sur la prise ou sur l'appareil ne suffit pas à rendre autorisé ce qui est interdit dans un volume.</p>
+<h2>La règle des 60 cm : comment la mesurer ?</h2>
+<p>La mesure part du volume 1, donc du bord de la baignoire ou du receveur. Prenez la partie de la machine et la prise les plus proches de l'eau, pas le milieu de l'appareil. Gardez quelques centimètres de marge pour la faïence, les plinthes et le recul du lave-linge.</p>
+<p>Pour une douche à l'italienne, sans receveur, ne mesurez pas 60 cm depuis le bord du carrelage en pente. Le tracé part de la sortie d'eau. Le volume 1 s'étend en principe sur 1,20 m autour d'elle, puis le volume 2 ajoute 60 cm. La position de la douchette ou de la douche de tête change donc le résultat. Je demande que l'électricien reporte ces volumes sur le plan.</p>
+<h2>Une paroi de douche suffit-elle à rapprocher le lave-linge ?</h2>
+<p>Pas n'importe laquelle. Seules les parois fixes, pérennes et jointives au sol peuvent limiter les volumes. Je vérifie aussi leur hauteur, car les volumes 1 et 2 montent à 2,25 m dans le cas courant. Quand la paroi ne ferme qu'une partie du côté, la distance se mesure en la contournant par son extrémité.</p>
+<p>Un rideau, une porte de douche coulissante ou un pare-baignoire pivotant ne comptent pas. Pour une vitre fixe du commerce, je reste prudent : vérifiez sa hauteur et sa fixation, et faites valider le tracé par l'électricien avant la commande.</p>
+<div class="note"><p><strong>Cas fictif :</strong> le plan montre un lave-linge à 40 cm d'un receveur, derrière une porte vitrée coulissante. La porte ne coupe pas le volume 2. Je ne signerais pas ce plan en l'état : il faut éloigner la machine ou prévoir une vraie séparation, puis refaire la mesure.</p></div>
+<h2>Quels circuits électriques le devis doit-il prévoir ?</h2>
+<p>Chaque machine a son <a href="analyse-devis-electricite.html">circuit spécialisé</a>, c'est-à-dire une ligne qui part du tableau et ne sert qu'à elle. Une prise déjà en place près du meuble ne prouve pas que ce circuit existe. Une multiprise ou un seul circuit partagé entre les deux machines ne répondent pas à ce besoin. Voici les repères donnés par Legrand.</p>
+<ul>
+<li><strong>Lave-linge :</strong> un disjoncteur de 20 A au maximum, des conducteurs de 2,5 mm² au minimum et un interrupteur différentiel 30 mA de type A.</li>
+<li><strong>Sèche-linge :</strong> son propre disjoncteur de 20 A au maximum et des conducteurs de 2,5 mm² au minimum. Le différentiel 30 mA peut être de type AC, le type A étant préférable.</li>
+</ul>
+<p>Dans la salle de bain, Promotelec rappelle que tous les circuits doivent avoir une protection différentielle 30 mA. La liaison équipotentielle supplémentaire, qui relie à la terre les éléments métalliques concernés, fait aussi partie des points à faire contrôler.</p>
+<p>Sur le devis, je veux voir deux circuits nommés, les prises placées hors volume, le tirage des câbles et le raccordement au tableau. Demandez s'il reste de la place au tableau et si le différentiel en place convient. Si un tableau complémentaire est nécessaire, son prix doit apparaître avant les travaux.</p>
+<h2>Arrivée d'eau et évacuation : les lignes à ne pas oublier</h2>
+<p>L'électricité ne règle pas tout. Le lave-linge a besoin d'eau et d'une évacuation avec siphon. Pour cette évacuation, le fabricant Nicoll, qui présente les règles du DTU 60.11, indique un diamètre de 40 mm pour un lave-linge et une pente de 1 à 3 cm par mètre pour les collecteurs d'eaux usées. Si la machine passe à l'autre bout de la pièce, le trajet du tuyau doit être dessiné et chiffré.</p>
+<ul>
+<li>Arrivée d'eau avec un robinet d'arrêt accessible.</li>
+<li>Évacuation et siphon, avec le diamètre, le trajet et le point de raccordement.</li>
+<li>Saignées, rebouchage, reprise de l'étanchéité et de la faïence si les réseaux sont encastrés.</li>
+<li>Pompe de relevage seulement si l'entreprise explique pourquoi l'écoulement naturel est impossible.</li>
+</ul>
+<p>Si vous démolissez une cloison ou percez des matériaux dans un immeuble dont le permis de construire date d'avant le 1er juillet 1997, posez aussi la question du <strong>repérage amiante avant travaux</strong>. Demandez qui le commande et à quel prix.</p>
+<h2>Sèche-linge : quelle aération prévoir ?</h2>
+<p>Cela dépend de l'appareil. Notez son type sur le devis ou sur le plan, même si vous l'achetez vous-même.</p>
+<ul>
+<li><strong>À évacuation :</strong> il rejette de l'air humide par une gaine. Selon Que Choisir, une ouverture vers l'extérieur est indispensable, et cette gaine ne doit en aucun cas être raccordée à la ventilation du logement ni au conduit d'un poêle.</li>
+<li><strong>À condensation, avec ou sans pompe à chaleur :</strong> pas de sortie vers l'extérieur, mais la pièce doit être bien ventilée et l'air doit circuler autour de la machine. L'eau va dans un réservoir ou vers la vidange, selon le modèle et son raccordement.</li>
+</ul>
+<p>Regardez la bouche d'extraction de la salle de bain. Dans un logement équipé d'une VMC simple flux, l'Agence qualité construction rappelle que chaque pièce de service, dont la salle de bain, doit en avoir une et que l'air doit pouvoir circuler dans le logement, par exemple sous les portes. Si vous faites aussi sécher du linge sur un étendoir, l'ADEME conseille une grande pièce bien aérée ou une pièce avec bouche de VMC.</p>
+<h2>Superposer les machines : que vérifier ?</h2>
+<p>La colonne fait gagner de la surface au sol, elle ne change rien aux volumes. Un sèche-linge à chargement frontal peut se poser sur un lave-linge à hublot de dimensions compatibles avec un kit de superposition adapté. Que Choisir insiste sur la stabilité et la mise à niveau du lave-linge. Lisez les deux notices avant l'achat.</p>
+<p>Ajoutez au plan les dimensions réelles, la profondeur avec les tuyaux, l'ouverture des hublots et l'accès au robinet. Si vous voulez une niche ou un placard, demandez la ventilation prévue et la façon de sortir les appareils pour les réparer. Sur un plancher bois, je demande aussi comment le support sera vérifié et mis à niveau.</p>
+<h2>Que demander sur le devis, et à quel taux de TVA ?</h2>
+<p>Un « forfait électricité salle de bain » ne dit pas où iront les prises. Demandez un plan coté avec les volumes, la paroi, les machines, les prises et les évacuations. Précisez aussi qui fait quoi entre le plombier, l'électricien et le poseur de faïence, et qui fournit le kit de superposition. La <a href="analyse-devis-salle-de-bain.html">liste des postes d'un devis de salle de bain</a> aide à relire le reste, comme <a href="guide-oublis-devis-salle-de-bain.html">les oublis qui reviennent en supplément</a>.</p>
+<p>Pour la TVA, les travaux d'aménagement d'un logement achevé depuis plus de 2 ans relèvent en principe de 10 % en métropole, si les conditions sont réunies et certifiées par vous sur le devis ou la facture. Le lave-linge et le sèche-linge sont des équipements ménagers : leur fourniture reste au taux normal, 20 % en métropole. Des lignes séparées permettent de le contrôler.</p>
+<p>Vous n'avez pas encore de devis et vous hésitez sur l'implantation ? La page <a href="avis-avant-travaux.html">avis avant travaux</a> explique comment me soumettre votre projet à ce stade.</p>
+<h2>Ce que je vérifie sur un devis avec lave-linge dans la salle de bain</h2>
+<ul>
+<li>Les deux machines et leurs prises sont hors des volumes sur un plan coté.</li>
+<li>La paroi qui sert au tracé est décrite : fixe ou non, hauteur, jonction au sol.</li>
+<li>Les deux circuits, leurs protections et la place au tableau sont chiffrés.</li>
+<li>L'eau, l'évacuation et les reprises de murs figurent dans un lot précis.</li>
+<li>Le type de sèche-linge est compatible avec l'aération de la pièce.</li>
+<li>La TVA des appareils est distinguée de celle des travaux.</li>
+</ul>
+<p style="font-size: 15px !important; color: #5b6784 !important;">Article d'information générale, à jour au 1er décembre 2026, qui ne remplace pas l'étude d'un électricien sur place. Sources : Promotelec (normes électriques de la salle de bains ; brochure NF C 15-100 ; volumes d'une douche sans receveur) ; Legrand (norme en salle de bain, circuits lave-linge et sèche-linge) ; Nicoll (DTU 60.11) ; Que Choisir (choisir son sèche-linge) ; Agence qualité construction (fiche VMC simple flux) ; ADEME (entretien du linge) ; INRS (repérage amiante avant travaux) ; entreprendre.service-public.gouv.fr (TVA des travaux de rénovation).</p>''', 6, date="2026-12-01")
+
+
 # ---------- Pages Méthode et Engagements
 # ---------- Nouveaux guides (tools/nouveaux_guides.py)
 FAQS.update(NG.GUIDE_FAQS)
@@ -915,7 +981,7 @@ page("analyse-devis-salle-de-bain",
 <ul><li><b>L'étanchéité sous carrelage absente ou floue.</b> En zone de douche, un système d'étanchéité (liquide ou natte, selon le support) est indispensable. Une plaque hydrofuge seule n'est pas étanche.</li>
 <li><b>La dépose et l'évacuation des gravats oubliées.</b> Retirer faïence, carrelage et baignoire prend du temps et génère des déchets : s'ils ne sont pas chiffrés, ils reviendront en supplément.</li>
 <li><b>La plomberie au forfait.</b> Un forfait sans détail empêche de savoir si les alimentations, les évacuations et les robinets d'arrêt sont refaits.</li>
-<li><b>L'électricité.</b> Les volumes de sécurité autour de la douche et de la baignoire (norme NF C 15-100) imposent des règles précises pour les prises, les spots et le chauffage.</li>
+<li><b>L'électricité.</b> Les volumes de sécurité autour de la douche et de la baignoire (norme NF C 15-100) imposent des règles précises pour les prises, les spots et le chauffage. Elles décident aussi de <a href="guide-lave-linge-seche-linge-salle-de-bain.html">la place du lave-linge et du sèche-linge dans la salle de bain</a>.</li>
 <li><b>La ventilation.</b> Une salle de bain refaite sans ventilation adaptée vieillit mal.</li>
 <li><b>La pente et l'évacuation de la douche</b>, surtout pour une douche à l'italienne.</li></ul>
 <h2>Exemple de ligne à faire préciser</h2>
