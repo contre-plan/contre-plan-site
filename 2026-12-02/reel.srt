@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:02,125
+Clim : où passent les
+
+2
+00:00:02,125 --> 00:00:04,100
+tuyaux ? Regardez le devis.
+
+3
+00:00:04,650 --> 00:00:06,464
+Appareils : 55 % du
+
+4
+00:00:06,464 --> 00:00:08,279
+devis, soit 3 300 €.
+
+5
+00:00:08,279 --> 00:00:09,730
+Faites écrire le modèle.
+
+6
+00:00:10,280 --> 00:00:12,094
+Pose et liaisons : 30
+
+7
+00:00:12,094 --> 00:00:13,909
+%, soit 1 800 €.
+
+8
+00:00:13,909 --> 00:00:15,360
+Demandez la longueur prévue.
+
+9
+00:00:15,910 --> 00:00:17,729
+Mise en service et évacuation
+
+10
+00:00:17,729 --> 00:00:19,548
+de l'eau : 15 %,
+
+11
+00:00:19,548 --> 00:00:20,640
+soit 900 €.
+
+12
+00:00:21,190 --> 00:00:23,004
+Trois questions : quelle longueur
+
+13
+00:00:23,004 --> 00:00:24,819
+de liaison, quel appareil, qui
+
+14
+00:00:24,819 --> 00:00:26,270
+met en service ?
+
+15
+00:00:26,820 --> 00:00:29,149
+Liaison non écrite, prix incertain.
+
+16
+00:00:29,149 --> 00:00:31,478
+Enregistrez ce post pour votre
+
+17
+00:00:31,478 --> 00:00:32,410
+prochain devis.
