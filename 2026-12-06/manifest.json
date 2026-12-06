@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-06",
+ "episode": 50,
+ "sujet": "La puissance annoncée au devis : par quel froid ?",
+ "vente": false,
+ "titre": "Puissance au devis : annoncée par quel froid ?",
+ "tiktok_text": "8 kW annoncés. Par quel froid ?\n\nChiffres d'illustration. Sur un devis de pompe à chaleur, ces kilowatts mesurent la chaleur fournie, et ils dépendent de la température dehors. Les fiches commerciales mettent souvent en avant une valeur à +7 °C. En plein gel, la même machine peut donner moins.\n\nUn chauffage se dimensionne à la température de base, un froid de référence propre à votre secteur. Demandez à l'artisan la puissance à cette température et ce qui prend le relais s'il en manque. Pour une PAC air/eau avec une prime énergie CEE, le professionnel doit aussi rédiger une note de dimensionnement, qui compare la puissance aux pertes de chaleur du logement, et vous la remettre dès l'engagement, en général quand vous acceptez le devis.\n\nSur un devis travaux ou rénovation, un chiffre sans sa condition ne prouve rien.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis. Prochain épisode : « Selon état, à prévoir : la traduction ».\n\nVous voulez que je relise le vôtre ? Envoyez-le en message privé : chaque samedi, je relis un devis d'abonné, rendu anonyme. Abonnez-vous pour ne pas le rater.\n\n#devistravaux #renovationmaison #travaux #pompeachaleur #conseilstravaux",
+ "instagram_text": "Puissance au devis : annoncée par quel froid ?\n\n8 kW annoncés. Par quel froid ?\n\nChiffres d'illustration. Sur un devis de pompe à chaleur, ces kilowatts mesurent la chaleur fournie, et ils dépendent de la température dehors. Les fiches commerciales mettent souvent en avant une valeur à +7 °C. En plein gel, la même machine peut donner moins.\n\nUn chauffage se dimensionne à la température de base, un froid de référence propre à votre secteur. Demandez à l'artisan la puissance à cette température et ce qui prend le relais s'il en manque. Pour une PAC air/eau avec une prime énergie CEE, le professionnel doit aussi rédiger une note de dimensionnement, qui compare la puissance aux pertes de chaleur du logement, et vous la remettre dès l'engagement, en général quand vous acceptez le devis.\n\nSur un devis travaux ou rénovation, un chiffre sans sa condition ne prouve rien.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis. Prochain épisode : « Selon état, à prévoir : la traduction ».\n\nVous voulez que je relise le vôtre ? Envoyez-le en message privé : chaque samedi, je relis un devis d'abonné, rendu anonyme. Abonnez-vous pour ne pas le rater.\n\n#devistravaux #renovationmaison #travaux #pompeachaleur #conseilstravaux",
+ "tiktok_images": [
+  "tk1.jpg",
+  "tk2.jpg",
+  "tk3.jpg",
+  "tk4.jpg",
+  "tk5.jpg",
+  "tk6.jpg"
+ ],
+ "instagram_images": [
+  "igj1.jpg",
+  "igj2.jpg",
+  "igj3.jpg",
+  "igj4.jpg",
+  "igj5.jpg",
+  "igj6.jpg"
+ ],
+ "reel": "reel.mp4",
+ "cover": "cover.jpg",
+ "story": "story.jpg",
+ "note": 10,
+ "note_relecteur": null,
+ "note_gemini": 10,
+ "exactitude": 2,
+ "conformite": 1,
+ "tiktok_format": "carrousel",
+ "format": "verdict",
+ "note_detail": "accroche 2/2, une idée par slide 2/2, clarté 2/2, exactitude 2/2, conformité 1/1, envie d'enregistrer 1/1",
+ "accroche_type": "question",
+ "point_faible": "L'extrait de devis affiche des montants HT (en-tête fixe du modèle).",
+ "slides_resume": [
+  "8 kW annoncés, par quel froid ?",
+  "La puissance dépend du froid",
+  "+7 °C n'est pas la température de calcul",
+  "Les risques d'une PAC trop petite",
+  "À faire écrire : puissance à froid, note, appoint",
+  "Un chiffre sans sa condition ne prouve rien"
+ ],
+ "regle_verifiee": "Fiche CEE BAR-TH-171 (note de dimensionnement à la température de base, remise à l'engagement) et fiche AQC E10 PAC air/eau (puissance à la température de base et non au point d'essai +7 °C, effets du sous-dimensionnement) – Gemini : 10/10, confirmé",
+ "reprise": null,
+ "reponses": [],
+ "voix_off": "8 kW annoncés sur ce devis. Oui, mais par quel froid ? La puissance d'une pompe à chaleur air/eau change avec la température dehors. Le chiffre mis en avant vaut souvent à +7 degrés, pas en plein gel. Trop petite, elle tourne sans arrêt, fatigue et chauffe mal. Demandez la puissance à froid, la note de dimensionnement et l'appoint prévu. Un chiffre sans sa condition ne prouve rien. Enregistrez ce post pour votre prochain devis.",
+ "youtube": {
+  "title": "Devis pompe à chaleur : 8 kW, mais à quelle température extérieure ?",
+  "description": "La puissance d'une PAC ne dit rien sans la température à laquelle elle est donnée. Demandez la valeur à la température de base, l'appoint prévu et, avec une prime CEE pour une PAC air/eau, la note de dimensionnement.\n\nFaites relire votre devis par un ingénieur BTP avant de signer : contre-plan.com\n\n#devistravaux #pompeachaleur #chauffage",
+  "tags": "devis travaux, devis pompe à chaleur, pompe à chaleur air eau, puissance pompe à chaleur, note de dimensionnement, prime cee, renovation maison"
+ },
+ "pinterest": null
+}

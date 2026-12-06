@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:02,083
+8 kW annoncés sur ce
+
+2
+00:00:02,083 --> 00:00:04,017
+devis. Oui, mais par quel
+
+3
+00:00:04,017 --> 00:00:04,790
+froid ?
+
+4
+00:00:05,340 --> 00:00:07,169
+La puissance d'une pompe à
+
+5
+00:00:07,169 --> 00:00:08,998
+chaleur air/eau change avec la
+
+6
+00:00:08,998 --> 00:00:09,730
+température dehors.
+
+7
+00:00:10,280 --> 00:00:12,094
+Le chiffre mis en avant
+
+8
+00:00:12,094 --> 00:00:13,909
+vaut souvent à +7 degrés,
+
+9
+00:00:13,909 --> 00:00:15,360
+pas en plein gel.
+
+10
+00:00:15,910 --> 00:00:17,935
+Trop petite, elle tourne sans
+
+11
+00:00:17,935 --> 00:00:19,960
+arrêt, fatigue et chauffe mal.
+
+12
+00:00:20,510 --> 00:00:22,339
+Demandez la puissance à froid,
+
+13
+00:00:22,339 --> 00:00:24,168
+la note de dimensionnement et
+
+14
+00:00:24,168 --> 00:00:24,900
+l'appoint prévu.
+
+15
+00:00:25,450 --> 00:00:27,657
+Un chiffre sans sa condition
+
+16
+00:00:27,657 --> 00:00:29,863
+ne prouve rien. Enregistrez ce
+
+17
+00:00:29,863 --> 00:00:32,070
+post pour votre prochain devis.
