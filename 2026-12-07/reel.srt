@@ -1,0 +1,71 @@
+1
+00:00:00,150 --> 00:00:02,083
+« Selon état. » Traduction
+
+2
+00:00:02,083 --> 00:00:04,017
+: le prix n'est pas
+
+3
+00:00:04,017 --> 00:00:04,790
+encore écrit.
+
+4
+00:00:05,340 --> 00:00:07,159
+Selon état : le montant
+
+5
+00:00:07,159 --> 00:00:08,978
+dépendra de ce qu'on trouvera
+
+6
+00:00:08,978 --> 00:00:10,070
+sous le carrelage.
+
+7
+00:00:10,620 --> 00:00:12,449
+Hors imprévus : tuyau rouillé,
+
+8
+00:00:12,449 --> 00:00:14,278
+350 € de plus, rien
+
+9
+00:00:14,278 --> 00:00:15,010
+n'était écrit.
+
+10
+00:00:15,560 --> 00:00:17,367
+À prévoir : un poste
+
+11
+00:00:17,367 --> 00:00:19,173
+sans montant. On ne sait
+
+12
+00:00:19,173 --> 00:00:20,980
+pas ce qui est inclus.
+
+13
+00:00:21,530 --> 00:00:23,344
+Faites écrire un montant ou
+
+14
+00:00:23,344 --> 00:00:25,159
+un plafond, et un accord
+
+15
+00:00:25,159 --> 00:00:26,610
+écrit avant tout supplément.
+
+16
+00:00:27,160 --> 00:00:29,403
+Sans montant écrit, la formule
+
+17
+00:00:29,403 --> 00:00:31,646
+reste ouverte. Enregistrez ce post
+
+18
+00:00:31,646 --> 00:00:33,440
+pour votre prochain devis.
