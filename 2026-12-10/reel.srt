@@ -1,0 +1,71 @@
+1
+00:00:00,150 --> 00:00:02,065
+Carrelage fourni et posé,
+
+2
+00:00:02,065 --> 00:00:03,981
+2 400 €. Mais combien vaut
+
+3
+00:00:03,981 --> 00:00:05,130
+la pose ?
+
+4
+00:00:05,680 --> 00:00:07,521
+Sur une seule ligne, le
+
+5
+00:00:07,521 --> 00:00:09,362
+matériau et le travail sont
+
+6
+00:00:09,362 --> 00:00:09,730
+mélangés.
+
+7
+00:00:10,280 --> 00:00:12,099
+Deux devis au même total
+
+8
+00:00:12,099 --> 00:00:13,918
+peuvent cacher 875 € d'écart
+
+9
+00:00:13,918 --> 00:00:15,010
+sur le carrelage.
+
+10
+00:00:15,560 --> 00:00:17,389
+Et si vous changez de
+
+11
+00:00:17,389 --> 00:00:19,218
+modèle, le supplément devient difficile
+
+12
+00:00:19,218 --> 00:00:19,950
+à vérifier.
+
+13
+00:00:20,500 --> 00:00:22,329
+Demandez le prix au m²,
+
+14
+00:00:22,329 --> 00:00:24,158
+la référence, la quantité, puis
+
+15
+00:00:24,158 --> 00:00:24,890
+la pose.
+
+16
+00:00:25,440 --> 00:00:27,826
+Séparez fourniture et pose. Enregistrez
+
+17
+00:00:27,826 --> 00:00:30,213
+ce post pour votre prochain
+
+18
+00:00:30,213 --> 00:00:30,690
+devis.
