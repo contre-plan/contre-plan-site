@@ -79,6 +79,38 @@ h1{font-size:clamp(32px,5.5vw,48px)!important}
 <option>Partenariat ou presse</option>
 <option>Autre</option>
 </select></label>
+<div class="cp-f2">
+<label>Type de travaux<select id="cp-type-travaux" required>
+<option value="">Choisissez</option>
+<option>Rénovation complète</option>
+<option>Salle de bain</option>
+<option>Cuisine</option>
+<option>Pompe à chaleur ou chauffage</option>
+<option>Isolation</option>
+<option>Toiture</option>
+<option>Menuiseries ou fenêtres</option>
+<option>Électricité ou plomberie</option>
+<option>Extension ou gros œuvre</option>
+<option>Autre ou je ne sais pas encore</option>
+</select></label>
+<label>Avez-vous déjà un devis ?<select id="cp-devis-recu" required>
+<option value="">Choisissez</option>
+<option>Oui, un devis</option>
+<option>Oui, plusieurs devis</option>
+<option>Non, pas encore</option>
+<option>Pas de devis, autre question</option>
+</select></label>
+</div>
+<div class="cp-f2">
+<label>Délai avant signature ou début des travaux<select id="cp-delai" required>
+<option value="">Choisissez</option>
+<option>Signature imminente, moins d'une semaine</option>
+<option>Dans le mois</option>
+<option>Dans 1 à 3 mois</option>
+<option>Plus tard, je me renseigne</option>
+</select></label>
+<label>Téléphone <span style="font-weight:400">(facultatif)</span><input type="tel" id="cp-telephone" maxlength="20" autocomplete="tel" inputmode="tel" pattern="[0-9+(). -]{8,20}" title="Numéro de téléphone, chiffres et espaces uniquement"></label>
+</div>
 <label>Comment avez-vous connu Contre-Plan ? <span style="font-weight:400">(facultatif)</span><select id="cp-source">
 <option value="">Choisissez</option>
 <option>Recherche Google</option>
