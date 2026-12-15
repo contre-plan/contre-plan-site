@@ -98,7 +98,7 @@ def FOOTER(root=""):
 <div class="cp-foot-col"><p>Le service</p>{L("methode.html","Ma méthode")}{L("engagements.html","Mes engagements")}{L("votre-cas.html","Votre cas est-il couvert ?")}{L("achat-avec-travaux.html","Achat avec travaux")}{L("professionnels.html","Professionnels")}{L("avis-avant-travaux.html","Avis avant travaux")}{L("exemple-rapport-contre-plan.pdf","Exemple de rapport","telechargement-exemple-rapport")}{L("index.html#tarifs","Tarifs")}{L("contact.html","Contact")}<a href="commander.html" data-goatcounter-click="clic-commander-pied">Commander une analyse</a></div>
 <div class="cp-foot-col"><p>Par travaux</p>{L("analyse-devis-salle-de-bain.html","Salle de bain")}{L("analyse-devis-pompe-a-chaleur.html","Pompe à chaleur")}{L("analyse-devis-isolation.html","Isolation")}{L("analyse-devis-toiture.html","Toiture")}{''.join(L(j['slug'] + '.html', j['kicker']) for j in NG.JOB_PAGES)}{L("cas-fictifs.html","Exemples d'analyses")}</div>
 <div class="cp-foot-col"><p>Ressources</p>{L("guides.html","Guides")}{L("comparer-ses-devis.html","Tableau comparatif")}{L("modeles-messages-artisan.html","Modèles de messages")}{L("lexique-devis-travaux.html","Lexique")}{L("checklist-devis-travaux.pdf","Check-list PDF","telechargement-checklist")}<a href="{NEWS}" target="_blank" rel="noopener" data-goatcounter-click="clic-conseil-du-mois">Le conseil du mois par e-mail</a></div>
-</div><div class="cp-foot-bottom"><span>© 2026 Contre-Plan</span><a href="{root}mentions-legales.html" class="cp-ml">Mentions légales</a><a href="{root}cgv.html" class="cp-ml">CGV</a><a href="{root}confidentialite.html" class="cp-ml">Confidentialité</a></div></footer>"""
+</div><div class="cp-foot-bottom"><span>© 2026 Contre-Plan</span><a href="{root}mentions-legales.html" class="cp-ml">Mentions légales</a><a href="{root}cgv.html" class="cp-ml">CGV</a><a href="{root}confidentialite.html" class="cp-ml">Confidentialité</a><a href="{root}retractation.html" class="cp-ml">Renoncer au contrat ici</a></div></footer>"""
 
 def footer(root="", chat=False):
     return FOOTER(root) + f"""
@@ -201,6 +201,7 @@ FAQS = {
 UPDATED = {'guide-artisan-retard-chantier-que-faire': "2026-11-11", 'guide-acompte-paiement-devis-travaux': "2026-10-26", 'guide-bien-demander-ses-devis': "2026-10-26", 'guide-mentions-obligatoires-devis': "2026-10-26", 'guide-oublis-devis-salle-de-bain': "2026-10-26", 'guide-reception-travaux-reserves': "2026-10-26", 'guide-tva-travaux-renovation': "2026-10-26"}
 for _s in ['guide-tva-travaux-renovation','guide-mentions-obligatoires-devis','guide-reception-travaux-reserves','guide-verifier-assurance-decennale','guide-negocier-devis-travaux','guide-depassement-devis-travaux-supplementaires','guide-annuler-devis-signe-retractation']:
     UPDATED[_s] = "2026-10-27"  # relecture et corrections du 27/10/2026
+UPDATED['guide-mentions-obligatoires-devis'] = "2026-12-01"
 SANS_CTA_HAUT = {"guide-constat-retard-chantier", "guide-artisan-retard-chantier-que-faire", "guide-artisan-injoignable-apres-acompte", "guide-reception-travaux-reserves"}  # chantier déjà en cours : pas d'appel « devis »
 GUIDE_CTA_HAUT = '<p class="cp-guide-cta">Vous avez déjà un devis ? Je le relis ligne par ligne : 29 €, rapport sous 48 h. <a href="commander.html" data-goatcounter-click="clic-guide-haut">Faire analyser mon devis →</a></p>\n'
 AUTEUR = "Rédigé par <a href=\"methode.html\">Arthur Demange, ingénieur BTP</a> (diplômé de l'ESITC de Metz, 10 ans dans le BTP, stages et jobs d'été compris, environ 1 000 devis lus)"
@@ -365,6 +366,7 @@ article("guide-mentions-obligatoires-devis",
 <p>Depuis le 1<sup>er</sup> juillet 2021, un devis de travaux doit indiquer l'<strong>estimation de la quantité de déchets</strong>, les <strong>modalités d'enlèvement et de tri</strong>, les <strong>points de collecte</strong> prévus et le <strong>coût estimé</strong> de cette gestion. C'est aussi un excellent révélateur : si l'évacuation n'est pas chiffrée, elle risque de revenir en supplément.</p>
 <h2>5. Travaux de rénovation énergétique et aides</h2>
 <p>Si vous visez MaPrimeRénov', les CEE ou un éco-PTZ, le devis doit aussi mentionner la <strong>qualification RGE</strong> de l'entreprise (organisme et numéro), les <strong>caractéristiques de performance</strong> des équipements et matériaux (résistance thermique de l'isolant, coefficient de performance d'une pompe à chaleur…) et les <strong>surfaces traitées</strong>. Un oubli peut faire perdre l'aide.</p>
+<p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
 <h2>6. Paiement et garanties</h2>
 <ul>
 <li>Les <strong>conditions de paiement</strong> : montant de l'acompte et échéancier. La loi ne fixe pas de plafond général, mais l'usage est d'environ 30 % à la signature : au-delà de 40 à 50 %, demandez pourquoi.</li>
@@ -457,7 +459,7 @@ JOBS = {
         ("Comment savoir si la puissance de la pompe à chaleur est adaptée ?",
          "Demandez sur quelle base elle a été choisie. Un dimensionnement sérieux part des déperditions du logement (isolation, volume, zone climatique, température de départ des émetteurs), pas seulement de la surface habitable."),
         ("L'entreprise doit-elle être RGE ?",
-         "Oui si vous comptez sur MaPrimeRénov' ou sur une prime CEE : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes."),
+         "Oui si vous comptez sur MaPrimeRénov' ou sur une prime CEE : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes. À partir du 1er janvier 2027, pour des travaux aidés, l'entreprise qui vous facture et sous-traite la réalisation doit elle aussi être RGE."),
         ("Comment faire relire mon devis de pompe à chaleur ?",
          "Commandez l'analyse en ligne et envoyez votre devis en PDF ou en photo. Le rapport, livré sous 48 h, vérifie le dimensionnement annoncé, les postes techniques oubliés, la TVA et les aides déduites."),
     ]),
@@ -503,6 +505,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fourchettes_
         FOURCH.setdefault(_slug, []).append((_r["Poste"], _r["Unité"], int(float(_r["Basse € HT"])), int(float(_r["Haute € HT"])), _srcs))
 for _s in [k for k in list(PAGE_UPDATED)] + ["analyse-devis-veranda", "analyse-devis-piscine", "analyse-devis-poele", "analyse-devis-electricite", "analyse-devis-pompe-a-chaleur", "analyse-devis-extension", "analyse-devis-ravalement-facade", "analyse-devis-cuisine", "votre-cas", "guide-tva-travaux-renovation"]: PAGE_UPDATED[_s] = "2026-10-29"
 for _s in ["analyse-devis-poele", "analyse-devis-pompe-a-chaleur"]: PAGE_UPDATED[_s] = "2026-11-01"
+for _s in ["analyse-devis-pompe-a-chaleur", "analyse-devis-isolation"]: PAGE_UPDATED[_s] = "2026-12-01"
 def _fmt(n): return f"{n:,}".replace(",", " ")
 def fourch_html(slug):
     rows = FOURCH.get(slug)
@@ -1012,6 +1015,10 @@ page("analyse-devis-pompe-a-chaleur",
 <li>Pour une pompe à chaleur air-eau : le raccordement au circuit existant, le désembouage éventuel et la régulation.</li></ul>
 <h2>Les aides et la qualification RGE</h2>
 <p>Pour bénéficier des aides à la rénovation énergétique (MaPrimeRénov', primes CEE), l'entreprise doit être qualifiée RGE pour ces travaux : vérifiez-le sur france-renov.gouv.fr. Si une prime est déduite sur le devis, son montant et son origine doivent être indiqués clairement.</p>
+<p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
+<ul><li><b>Prime CEE « Coup de pouce chauffage »</b> : depuis le 1<sup>er</sup> septembre 2026, le modèle de pompe à chaleur doit en plus être agréé par l'État. Demandez la référence exacte sur le devis et vérifiez-la (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19057" target="_blank" rel="noopener">service-public</a>).</li>
+<li><b>Offre intégrée air-eau</b> : disponible depuis le 17 novembre 2026, sous conditions, notamment de revenus (ménages modestes et très modestes, en maison individuelle). Elle ne se cumule pas avec MaPrimeRénov' (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19085" target="_blank" rel="noopener">service-public</a>).</li>
+<li><b>Pompe à chaleur hybride</b> : sa fiche de prime CEE (BAR-TH-159) est supprimée depuis le 25 novembre 2026 (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129394" target="_blank" rel="noopener">arrêté du 20 novembre 2026</a>). Une opération engagée avant cette date peut rester éligible sous conditions : faites confirmer toute prime déduite.</li></ul>
 <p>Dans une maison, attention à la rénovation d'ampleur (MaPrimeRénov' Parcours accompagné) : depuis le 1<sup>er</sup> septembre 2026, l'aide n'est plus accordée si un chauffage au gaz est conservé après les travaux. Une pompe à chaleur ajoutée à côté d'une chaudière gaz maintenue, ou une pompe à chaleur hybride gaz, peut donc faire perdre l'aide de tout le projet. Vérifiez ce point avec votre conseiller France Rénov' avant de signer.</p>
 <h2>La TVA</h2>
 <p>Dans un logement achevé depuis plus de 2 ans, les pompes à chaleur éligibles à la rénovation énergétique relèvent du taux de 5,5 %. Depuis le 18 juillet 2026, c'est aussi possible pour une pompe à chaleur air/air réversible fixe qui atteint les performances exigées (classe énergétique, fluide frigorigène, pilotage à distance). La climatisation seule n'en bénéficie pas, et les chaudières fonctionnant au gaz ou au fioul sont au taux de 20 % depuis le 1er mars 2025. Vérifiez que le taux appliqué correspond bien à l'équipement.</p>
@@ -1037,7 +1044,7 @@ page("analyse-devis-isolation",
 <h2>Les aides, le RGE et la TVA</h2>
 <p>Les aides ont beaucoup changé : MaPrimeRénov' « par geste » ne finance plus l'isolation des murs depuis le 1<sup>er</sup> janvier 2026, ni celle des combles et de la toiture depuis le 1<sup>er</sup> septembre 2026. Ces travaux peuvent encore être aidés dans une rénovation d'ampleur accompagnée, ou par une prime CEE. Une MaPrimeRénov' « déduite » sur un devis d'isolation seule est donc à faire vérifier avant de signer.</p>
 <ul><li><b>Les seuils de résistance thermique</b> pour les primes CEE : R ≥ 7 en combles perdus, R ≥ 6 en rampants, R ≥ 3,7 pour les murs par l'extérieur ou l'intérieur.</li>
-<li><b>Le RGE</b> : vérifiez l'entreprise dans l'<a href="https://france-renov.gouv.fr/annuaire-rge" target="_blank" rel="noopener">annuaire officiel</a>, et que sa qualification couvre bien le type de travaux du devis (combles, murs par l'extérieur…).</li>
+<li><b>Le RGE</b> : vérifiez l'entreprise dans l'<a href="https://france-renov.gouv.fr/annuaire-rge" target="_blank" rel="noopener">annuaire officiel</a>, et que sa qualification couvre bien le type de travaux du devis (combles, murs par l'extérieur…). À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</li>
 <li><b>Les montants déduits</b> : chaque prime doit apparaître séparément, avec son nom et l'organisme qui la verse.</li></ul>
 <p>Dans un logement achevé depuis plus de 2 ans, l'isolation relève du taux de TVA de 5,5 %.</p>
 <h2>Exemple de ligne à faire préciser</h2>
@@ -1590,7 +1597,7 @@ ORDER = f'''<main id="contenu" class="cp-order">
 </ul></div>
 <div class="cp-ord-note"><p class="t">Inclus et non inclus</p><ul><li><b>Inclus</b> : lecture ligne par ligne, prix poste par poste, oublis, TVA, acompte, questions à poser à l'artisan et une question de suivi.</li><li><b>Non inclus</b> : visite du chantier, vérification sur place, conseil juridique ou fiscal. L'avis repose sur les documents que vous envoyez.</li><li><b>Formules 2 et 3</b> : devis jusqu'à 30 000 € chacun. Au-delà, prenez la formule gros devis.</li></ul><p>Le détail est à l'<a href="cgv.html">article 3 des CGV</a>.</p></div>
 <div class="cp-ord-note"><p class="t">Devis de plus de 100 000 € ou rénovation complète en plusieurs lots ?</p><p>Demandez d'abord le <a href="contact.html?sujet=prediagnostic">pré-diagnostic gratuit</a> : je vous annonce le prix avant toute commande.</p></div>
-<p class="cp-ord-legal">Droit de rétractation de 14 jours, dans les conditions de l'<a href="cgv.html#retractation">article 6 des CGV</a>. Médiateur de la consommation : CM2C. TVA non applicable, article 293 B du CGI.</p>
+<p class="cp-ord-legal">Droit de rétractation de 14 jours, dans les conditions de l'<a href="cgv.html#retractation">article 6 des CGV</a> : <a href="retractation.html">renoncer au contrat ici</a>. Médiateur de la consommation : CM2C. TVA non applicable, article 293 B du CGI.</p>
 </div>
 </div>
 </main>
@@ -1654,7 +1661,7 @@ page("avis-avant-travaux",
 <li>Vous recevez ma réponse écrite par e-mail sous 48 h.</li>
 </ol>
 <p><a class="btn" href="{STRIPE_AVIS}" data-goatcounter-click="clic-stripe-avis">Payer 29 € par carte →</a></p>
-<p class="note-s">Prix TTC, TVA non applicable (article 293 B du CGI). Paiement sécurisé par Stripe. En payant, vous acceptez les <a href="cgv.html">conditions générales de vente</a>. Droit de rétractation de 14 jours (<a href="cgv.html#retractation">article 6</a>).</p>
+<p class="note-s">Prix TTC, TVA non applicable (article 293 B du CGI). Paiement sécurisé par Stripe. En payant, vous acceptez les <a href="cgv.html">conditions générales de vente</a>. Droit de rétractation de 14 jours (<a href="cgv.html#retractation">article 6</a>) : <a href="retractation.html">renoncer au contrat ici</a>.</p>
 {_envoi_avis("msg-avis")}
 
 <div class="note"><p><b>Vous avez déjà un devis ?</b> L'analyse ligne par ligne est plus adaptée : à partir de 29 €, rapport PDF sous 48 h. <a href="commander.html" data-goatcounter-click="clic-avis-vers-commander">Faire analyser mon devis</a></p></div>
@@ -1683,6 +1690,36 @@ p404 = head("Page introuvable | Contre-Plan", "Cette page n'existe pas ou a ét�
 </main>
 ''' + footer(root="/")
 open(os.path.join(OUT, "404.html"), "w").write(p404)
+
+# ---------- rétractation en ligne (article L221-21 du Code de la consommation) : noindex, hors sitemap
+RETRACT = f'''<main id="contenu" class="cp-order"><div class="cp-order-in">
+<section class="cp-ord-box">
+<p>Vous avez 14 jours à compter de la commande pour vous rétracter, sans avoir à vous justifier. Les conditions, notamment après la livraison du rapport ou de l'avis, sont à l'<a href="cgv.html#retractation">article 6 des conditions de vente</a>.</p>
+<p>Pour une commande passée sur ComeUp, vous pouvez aussi utiliser la messagerie de la commande.</p>
+<form class="cp-form cp-retract" id="cp-retract" data-url="{DEPOT_URL}" novalidate>
+<div class="cp-retract-saisie">
+<label>Nom et prénom <input name="nom" maxlength="120" autocomplete="name" required aria-describedby="cp-retract-st"></label>
+<label>Votre commande <small class="cp-hint">Référence CP-… si vous l'avez, sinon la date de la commande et la formule.</small><input name="contrat" maxlength="200" required aria-describedby="cp-retract-st"></label>
+<label>E-mail où recevoir l'accusé de réception <input type="email" name="email" maxlength="120" autocomplete="email" required aria-describedby="cp-retract-st"></label>
+<input class="cp-hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Continuer</button>
+</div>
+<div class="cp-retract-recap" hidden tabindex="-1">
+<p><b>Je vous notifie ma rétractation du contrat ci-dessous.</b></p>
+<p>Nom et prénom : <b data-r="nom"></b><br>Commande : <b data-r="contrat"></b><br>Accusé de réception à : <b data-r="email"></b></p>
+<button type="button" class="cp-retract-ok">Confirmer la rétractation</button>
+<p><a href="#" class="cp-retract-mod">Modifier</a></p>
+</div>
+<div class="cp-depot-st" id="cp-retract-st" role="status" aria-live="polite"></div>
+<p class="cp-retract-secours" hidden><a class="btn dark" href="mailto:contact@contre-plan.com?subject=R%C3%A9tractation">Envoyer par e-mail</a></p>
+</form>
+<noscript><p>Écrivez à <a href="mailto:contact@contre-plan.com?subject=R%C3%A9tractation">contact@contre-plan.com</a> (objet « Rétractation ») en indiquant votre nom, votre commande et votre adresse e-mail.</p></noscript>
+<p class="note-s">Ces informations servent uniquement à traiter votre rétractation et à vous en accuser réception (<a href="confidentialite.html">politique de confidentialité</a>).</p>
+</section>
+</div></main>
+'''
+_rt = head("Renoncer au contrat ici | Contre-Plan", "Rétractation en ligne d'une commande passée à Contre-Plan.", "https://contre-plan.com/retractation.html").replace('<meta property="og:type" content="article">','<meta name="robots" content="noindex">') + pagehero("Rétractation", "Renoncer au contrat ici", "Remplissez les trois champs, vérifiez, puis confirmez. Vous recevez un accusé de réception par e-mail, avec la date et l'heure.", None, [("Accueil", "index.html"), ("Rétractation", None)]) + RETRACT + footer()
+open(os.path.join(OUT, "retractation.html"), "w").write(_rt)
 
 # ---------- pages légales (CGV, confidentialité) : noindex, hors sitemap
 import pages_legales as PL
