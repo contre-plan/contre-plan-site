@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:02,083
+Ah, ça rallonge. Votre devis
+
+2
+00:00:02,083 --> 00:00:04,017
+compte combien de mètres, au
+
+3
+00:00:04,017 --> 00:00:04,790
+juste ?
+
+4
+00:00:05,340 --> 00:00:07,154
+Ici, 10 m de câble
+
+5
+00:00:07,154 --> 00:00:08,969
+sont compris. Le mètre suivant
+
+6
+00:00:08,969 --> 00:00:10,420
+n'a pas de prix.
+
+7
+00:00:10,970 --> 00:00:12,799
+Garage à 18 m :
+
+8
+00:00:12,799 --> 00:00:14,628
+8 m en plus, soit
+
+9
+00:00:14,628 --> 00:00:15,360
+240 €.
+
+10
+00:00:15,910 --> 00:00:17,935
+En principe, ce supplément s'accepte
+
+11
+00:00:17,935 --> 00:00:19,960
+avant les travaux, pas après.
+
+12
+00:00:20,510 --> 00:00:22,339
+Faites écrire la longueur, le
+
+13
+00:00:22,339 --> 00:00:24,168
+prix du mètre et le
+
+14
+00:00:24,168 --> 00:00:24,900
+trajet mesuré.
+
+15
+00:00:25,450 --> 00:00:27,836
+Mesurez avant de signer. Enregistrez
+
+16
+00:00:27,836 --> 00:00:30,223
+ce post pour votre prochain
+
+17
+00:00:30,223 --> 00:00:30,700
+devis.
