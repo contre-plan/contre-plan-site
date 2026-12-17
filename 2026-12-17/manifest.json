@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-17",
+ "episode": 61,
+ "sujet": "Traduction : « Je suis assuré » et les papiers à voir avant de signer (attestation décennale, SIRET, label RGE) (reformulation élargie de « Comment repérer une fausse entreprise artisanale »)",
+ "vente": false,
+ "titre": "Artisan « assuré » : demandez l'attestation avec le devis",
+ "tiktok_text": "« Je suis assuré. » Traduction : montrez-moi le papier. Chiffres d'illustration.\n\nSur les devis de rénovation, cette phrase revient souvent, et elle ne prouve rien toute seule. L'attestation d'assurance décennale doit être jointe aux devis et factures, et remise au plus tard avant l'ouverture du chantier. Réclamez-la avant de signer. Le reste se vérifie vite : le SIRET se cherche dans l'annuaire des entreprises, et si une aide est prévue, le label RGE se contrôle dans l'annuaire France Rénov'.\n\nLa règle à retenir : pas d'attestation, pas de chantier.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis. Prochain épisode : la ligne « en option » d'un devis.\n\nVous voulez que je relise le vôtre ? Envoyez-le en message privé : chaque samedi, je relis un devis d'abonné, rendu anonyme. Abonnez-vous pour ne pas le rater.\n\n#devistravaux #renovationmaison #travaux #artisan #conseilstravaux",
+ "instagram_text": "Artisan « assuré » : demandez l'attestation avec le devis\n\n« Je suis assuré. » Traduction : montrez-moi le papier. Chiffres d'illustration.\n\nSur les devis de rénovation, cette phrase revient souvent, et elle ne prouve rien toute seule. L'attestation d'assurance décennale doit être jointe aux devis et factures, et remise au plus tard avant l'ouverture du chantier. Réclamez-la avant de signer. Le reste se vérifie vite : le SIRET se cherche dans l'annuaire des entreprises, et si une aide est prévue, le label RGE se contrôle dans l'annuaire France Rénov'.\n\nLa règle à retenir : pas d'attestation, pas de chantier.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis. Prochain épisode : la ligne « en option » d'un devis.\n\nVous voulez que je relise le vôtre ? Envoyez-le en message privé : chaque samedi, je relis un devis d'abonné, rendu anonyme. Abonnez-vous pour ne pas le rater.\n\n#devistravaux #renovationmaison #travaux #artisan #conseilstravaux",
+ "tiktok_images": [
+  "tk1.jpg",
+  "tk2.jpg",
+  "tk3.jpg",
+  "tk4.jpg",
+  "tk5.jpg",
+  "tk6.jpg"
+ ],
+ "instagram_images": [
+  "igj1.jpg",
+  "igj2.jpg",
+  "igj3.jpg",
+  "igj4.jpg",
+  "igj5.jpg",
+  "igj6.jpg"
+ ],
+ "reel": "reel.mp4",
+ "cover": "cover.jpg",
+ "story": "story.jpg",
+ "note": 9.5,
+ "note_relecteur": null,
+ "note_gemini": 8.5,
+ "exactitude": 2,
+ "conformite": 1,
+ "tiktok_format": "carrousel",
+ "format": "traduction",
+ "note_detail": "accroche 2/2, une idée par slide 2/2, clarté 2/2, exactitude 2/2 (après correction), conformité 1/1, envie d'enregistrer 0,5/1",
+ "accroche_type": "phrase d'artisan",
+ "point_faible": "slides 2 à 4 avec deux répliques chacune, un peu denses",
+ "slides_resume": [
+  "« Je suis assuré. » Traduction :",
+  "Sur l'assurance : attestation décennale jointe au devis",
+  "Sur l'entreprise : SIRET dans l'annuaire des entreprises",
+  "Sur les aides : label RGE, annuaire France Rénov'",
+  "À vérifier : SIRET, attestation, RGE",
+  "Pas d'attestation, pas de chantier."
+ ],
+ "regle_verifiee": "service-public.gouv.fr F2034 (vérifié le 10/04/2026) : attestation décennale remise avant l'ouverture du chantier, jointe aux devis et factures ; INC (art. L243-2 Code des assurances) : attestation jointe aux devis et factures, à contrôler : activité couverte et période de validité ; economie.gouv.fr (rénovation énergétique, arnaques) : annuaire des professionnels RGE via France Rénov' ; justice.fr : annuaire des entreprises par SIRET/SIREN – Gemini : 8,5/10, corrigé (attestation jointe au devis et non remise plus tard, carrelage remplacé par l'isolation des combles pour cohérence avec le RGE, phrase RGE reformulée, détail de la slide 5 précisé ; sa citation de l'art. L111-3-1 CCH non reprise faute de source lue)",
+ "reprise": null,
+ "source_idee": "https://app.notion.com/p/4361766a7d4a8198a97ae6963764553a",
+ "reponses": [],
+ "voix_off": "« Je suis assuré. » Traduction : montrez-moi le papier. L'attestation décennale doit être jointe au devis. Réclamez-la avant de signer. Le SIRET se vérifie sur l'annuaire des entreprises. Les papiers, c'est avant de signer. Si le devis parle d'aides, contrôlez le label RGE sur l'annuaire France Rénov'. À vérifier : le SIRET, l'attestation décennale, et le label RGE si une aide est prévue. Pas d'attestation, pas de chantier. Enregistrez ce post pour votre prochain devis.",
+ "youtube": {
+  "title": "Devis travaux : attestation décennale et SIRET de l'artisan à vérifier",
+  "description": "« Je suis assuré. » L'attestation d'assurance décennale doit être jointe au devis et remise au plus tard avant l'ouverture du chantier. Vérifiez aussi le SIRET dans l'annuaire des entreprises, et le label RGE sur l'annuaire France Rénov' si une aide est prévue.\n\nFaites relire votre devis par un ingénieur BTP avant de signer : contre-plan.com\n\n#devistravaux #artisan #conseilstravaux",
+  "tags": "devis travaux, devis isolation, attestation décennale, vérifier artisan, siret artisan, label rge, devis artisan"
+ },
+ "pinterest": null
+}
