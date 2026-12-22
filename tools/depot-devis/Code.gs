@@ -449,7 +449,7 @@ function texteConfirmation(s, ref, dep) {
   L.push(avis ? "- Prestation : avis avant travaux, réponse écrite d'un ingénieur BTP à votre question sur votre projet, envoyée par e-mail"
     : "- Prestation : analyse de devis de travaux par un ingénieur BTP, rapport PDF envoyé par e-mail" +
     (dep && FORMULES[dep.formule] ? ' (formule « ' + FORMULES[dep.formule] + ' »)' : ''));
-  L.push('- Montant payé : ' + euros(s.amount_total) + ' TTC (TVA non applicable, article 293 B du CGI). Le détail et la facture figurent dans l\'e-mail de Stripe.');
+  L.push('- Montant payé : ' + euros(s.amount_total) + ' TTC (TVA non applicable, article L. 233-3 du CIBS. Le détail et la facture figurent dans l\'e-mail de Stripe.');
   L.push('- Date : ' + fmt(quand, "dd/MM/yyyy 'à' HH:mm"));
   if (ref) L.push('- Référence : ' + ref);
   if (avis) {

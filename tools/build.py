@@ -1166,7 +1166,7 @@ page("professionnels",
 <h2>Les limites</h2>
 <p>L'analyse est documentaire et à distance. Ce n'est ni une expertise judiciaire, ni un diagnostic technique du bâtiment, ni une mission de maîtrise d'œuvre, et elle n'intervient pas dans un litige déjà engagé.</p>
 <h2 id="pack-pro">Pack pro : 5 analyses prépayées</h2>
-<p>Pour les professionnels qui orientent régulièrement des clients : <strong>5 analyses pour 125 €</strong> (25 € l'analyse au lieu de 29 €, TVA non applicable, article 293 B du CGI), valables 12 mois. Chaque analyse couvre un devis jusqu'à 30 000 €, avec le même rapport PDF sous 48 h.</p>
+<p>Pour les professionnels qui orientent régulièrement des clients : <strong>5 analyses pour 125 €</strong> (25 € l'analyse au lieu de 29 €, TVA non applicable, article L. 233-3 du CIBS, valables 12 mois. Chaque analyse couvre un devis jusqu'à 30 000 €, avec le même rapport PDF sous 48 h.</p>
 <ul><li><b>Comment l'obtenir</b> : demandez-le par le <a href="contact.html?sujet=professionnel">formulaire de contact</a> ; je vous envoie une facture à régler par carte ou par virement.</li>
 <li><b>Comment l'utiliser</b> : vous m'envoyez le devis de votre client par e-mail, avec son accord ou son nom et son adresse masqués, ou votre client l'envoie lui-même en citant votre structure. Je vous tiens le décompte des analyses restantes.</li>
 <li><b>Pour qui</b> : réservé aux professionnels (agences, courtiers, notaires, syndics, diagnostiqueurs, gestionnaires). Vous pouvez l'offrir à vos clients ou le refacturer comme vous le souhaitez.</li></ul>
@@ -1196,7 +1196,7 @@ _ml = f"""<style>.cp-ml-page,.cp-ml-page p{{font-size:11px!important;line-height
 <p style="margin:0">SIRET : {PL.SIRET} · Code APE : 71.12B (ingénierie, études techniques) · immatriculation au Registre national des entreprises le 27/10/2026</p>
 <p style="margin:0">Adresse : {PL.ADRESSE}</p>
 <p style="margin:0">E-mail : contact@contre-plan.com · Téléphone : <a href="tel:+33675836561" style="color:inherit;text-decoration:none">{PL.TEL}</a></p>
-<p style="margin:0">TVA non applicable, article 293 B du Code général des impôts.</p>
+<p style="margin:0">TVA non applicable, article L.&nbsp;233-3 du Code des impositions sur les biens et services.</p>
 <p style="margin:0">Directeur de la publication : {PL.NOM_EXPLOITANT}.</p>
 <h2 style="font-size:12px;margin:12px 0 2px;color:#14284b">Hébergement</h2>
 <p style="margin:0">GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Téléphone : +1 415 857 5430.</p>
@@ -1608,7 +1608,7 @@ ORDER = f'''<main id="contenu" class="cp-order">
 </ul></div>
 <div class="cp-ord-note"><p class="t">Inclus et non inclus</p><ul><li><b>Inclus</b> : lecture ligne par ligne, prix poste par poste, oublis, TVA, acompte, questions à poser à l'artisan et une question de suivi.</li><li><b>Non inclus</b> : visite du chantier, vérification sur place, conseil juridique ou fiscal. L'avis repose sur les documents que vous envoyez.</li><li><b>Formules 2 et 3</b> : devis jusqu'à 30 000 € chacun. Au-delà, prenez la formule gros devis.</li></ul><p>Le détail est à l'<a href="cgv.html">article 3 des CGV</a>.</p></div>
 <div class="cp-ord-note"><p class="t">Devis de plus de 100 000 € ou rénovation complète en plusieurs lots ?</p><p>Demandez d'abord le <a href="contact.html?sujet=prediagnostic">pré-diagnostic gratuit</a> : je vous annonce le prix avant toute commande.</p></div>
-<p class="cp-ord-legal">Droit de rétractation de 14 jours, dans les conditions de l'<a href="cgv.html#retractation">article 6 des CGV</a> : <a href="retractation.html">renoncer au contrat ici</a>. Médiateur de la consommation : CM2C. TVA non applicable, article 293 B du CGI.</p>
+<p class="cp-ord-legal">Droit de rétractation de 14 jours, dans les conditions de l'<a href="cgv.html#retractation">article 6 des CGV</a> : <a href="retractation.html">renoncer au contrat ici</a>. Médiateur de la consommation : CM2C. TVA non applicable, article L. 233-3 du CIBS.</p>
 </div>
 </div>
 </main>
@@ -1672,7 +1672,7 @@ page("avis-avant-travaux",
 <li>Vous recevez ma réponse écrite par e-mail sous 48 h.</li>
 </ol>
 <p><a class="btn" href="{STRIPE_AVIS}" data-goatcounter-click="clic-stripe-avis">Payer 29 € par carte →</a></p>
-<p class="note-s">Prix TTC, TVA non applicable (article 293 B du CGI). Paiement sécurisé par Stripe. En payant, vous acceptez les <a href="cgv.html">conditions générales de vente</a>. Droit de rétractation de 14 jours (<a href="cgv.html#retractation">article 6</a>) : <a href="retractation.html">renoncer au contrat ici</a>.</p>
+<p class="note-s">Prix TTC, TVA non applicable article L. 233-3 du CIBS. Paiement sécurisé par Stripe. En payant, vous acceptez les <a href="cgv.html">conditions générales de vente</a>. Droit de rétractation de 14 jours (<a href="cgv.html#retractation">article 6</a>) : <a href="retractation.html">renoncer au contrat ici</a>.</p>
 {_envoi_avis("msg-avis")}
 
 <div class="note"><p><b>Vous avez déjà un devis ?</b> L'analyse ligne par ligne est plus adaptée : à partir de 29 €, rapport PDF sous 48 h. <a href="commander.html" data-goatcounter-click="clic-avis-vers-commander">Faire analyser mon devis</a></p></div>

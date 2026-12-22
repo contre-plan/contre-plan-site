@@ -19,7 +19,7 @@ DEC_QUI = (", Cloudflare, Inc. (relais technique des outils gratuits du site et 
 
 CGV_BODY = f"""<p><em>Conditions en vigueur au {MAJ}.</em></p>
 <h2 id="vendeur">1. Qui vend</h2>
-<p>{NOM_EXPLOITANT} EI, nom commercial Contre-Plan (entreprise individuelle). Adresse : {ADRESSE}. SIRET : {SIRET}. Téléphone : <a href="tel:+33675836561">{TEL}</a>. E-mail : <a href="mailto:contact@contre-plan.com">contact@contre-plan.com</a>. TVA non applicable, article 293 B du Code général des impôts.</p>
+<p>{NOM_EXPLOITANT} EI, nom commercial Contre-Plan (entreprise individuelle). Adresse : {ADRESSE}. SIRET : {SIRET}. Téléphone : <a href="tel:+33675836561">{TEL}</a>. E-mail : <a href="mailto:contact@contre-plan.com">contact@contre-plan.com</a>. TVA non applicable, article L.&nbsp;233-3 du Code des impositions sur les biens et services.</p>
 
 <h2 id="champ">2. Champ d'application</h2>
 <p>Les présentes conditions générales de vente s'appliquent aux prestations de Contre-Plan commandées par un particulier ou par un professionnel (agent immobilier, syndic, gestionnaire de biens…). Les règles propres aux consommateurs, notamment le droit de rétractation (article 6) et la médiation de la consommation (article 9), bénéficient aux particuliers, ainsi qu'aux professionnels employant cinq salariés au plus lorsque la commande n'entre pas dans le champ de leur activité principale (article L221-3 du Code de la consommation).</p>
@@ -40,7 +40,7 @@ CGV_BODY = f"""<p><em>Conditions en vigueur au {MAJ}.</em></p>
 <li>de validation du devis, de garantie sur un prix, sur un montant d'économie ou sur le résultat d'une négociation ;</li>
 <li>de maîtrise d'œuvre, de suivi de chantier ni de mise en relation avec des entreprises.</li>
 </ul>
-<p><strong>Pack pro</strong> : réservé aux professionnels, il comprend 5 analyses de devis de travaux d'un montant jusqu'à 30 000 € chacun, au prix de 125 € TTC (TVA non applicable, article 293 B du CGI), payable sur facture. Les analyses sont utilisables pendant 12 mois à compter du paiement, pour les devis transmis par le professionnel ou par ses clients ; les analyses non utilisées à l'issue de ce délai ne sont pas remboursées. Chaque analyse suit les mêmes modalités, délais et exclusions que la formule 1 devis.</p>
+<p><strong>Pack pro</strong> : réservé aux professionnels, il comprend 5 analyses de devis de travaux d'un montant jusqu'à 30 000 € chacun, au prix de 125 € TTC (TVA non applicable, article L. 233-3 du CIBS, payable sur facture. Les analyses sont utilisables pendant 12 mois à compter du paiement, pour les devis transmis par le professionnel ou par ses clients ; les analyses non utilisées à l'issue de ce délai ne sont pas remboursées. Chaque analyse suit les mêmes modalités, délais et exclusions que la formule 1 devis.</p>
 <p><strong>Avis avant travaux</strong> : Contre-Plan répond par écrit à la question posée par le client sur son projet, à partir des photos, plans et documents transmis : points à vérifier, erreurs fréquentes, contenu attendu des devis. Cet avis est lui aussi fondé uniquement sur les documents transmis et comporte les mêmes exclusions que ci-dessus ; il ne remplace ni un diagnostic sur place, ni une étude de bureau d'études, ni une conception de plans.</p>
 <p>Le client reste seul décisionnaire de la suite qu'il donne au devis. Les prix de comparaison cités sont des ordres de grandeur, qui varient selon la région, l'accès au chantier et l'état de l'existant.</p>
 
