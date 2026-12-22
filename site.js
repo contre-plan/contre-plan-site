@@ -314,6 +314,7 @@
   (function () {
     var f = document.querySelector('.cp-form'), box = document.getElementById('cp-form-ok');
     if (!f || !box || !window.fetch || !window.FormData) return;   // sans JavaScript : envoi classique vers Google Forms
+    var startedAt = Date.now();
     function show(html, err) {
       box.className = 'cp-form-ok' + (err ? ' err' : ''); box.innerHTML = html; box.hidden = false;
       box.scrollIntoView({ behavior: 'smooth', block: 'center' }); box.focus({ preventScroll: true });
@@ -321,10 +322,21 @@
     f.addEventListener('submit', function (ev) {
       ev.preventDefault();
       var hp = document.getElementById('cp-hp'); if (hp && hp.value) return;   // robot
-      var data = new FormData(f), saved = {};
-      var src = document.getElementById('cp-source'), msg = f.querySelector('textarea');
-      if (src && src.value && msg) { data.set(msg.name, msg.value + "\n\n[Comment m'avez-vous connu : " + src.value + "]"); gc('source-' + src.value.toLowerCase().replace(/[^a-z]+/g, '-')); }
-      Array.prototype.forEach.call(f.elements, function (el) { if (el.name && el.type !== 'hidden') saved[el.name] = el.value; });
+      var msg = f.querySelector('textarea');
+      if (Date.now() - startedAt < 3000) { show('<p class="t">Prenez une seconde pour relire votre message.</p><p>Le formulaire refuse les envois trop rapides, pour limiter les robots. Cliquez à nouveau sur Envoyer.</p>', true); return; }
+      if (msg && (msg.value.match(/https?:\/\/|www\./gi) || []).length > 1) { show('<p class="t">Votre message contient plusieurs liens.</p><p>Pour limiter les robots, gardez un seul lien au maximum, ou décrivez le document sans le lier.</p>', true); return; }
+      var data = new FormData(f), saved = {}, savedById = {};
+      var src = document.getElementById('cp-source');
+      if (msg) {
+        var extra = [], typeTravaux = document.getElementById('cp-type-travaux'), devisRecu = document.getElementById('cp-devis-recu'), delai = document.getElementById('cp-delai'), telephone = document.getElementById('cp-telephone');
+        if (typeTravaux && typeTravaux.value) extra.push('Type de travaux : ' + typeTravaux.value);
+        if (devisRecu && devisRecu.value) extra.push('Devis déjà reçu : ' + devisRecu.value);
+        if (delai && delai.value) extra.push('Délai avant signature ou début des travaux : ' + delai.value);
+        if (telephone && telephone.value) extra.push('Téléphone : ' + telephone.value);
+        if (extra.length) data.set(msg.name, msg.value + "\n\n[Qualification]\n" + extra.join("\n"));
+        if (src && src.value) { data.set(msg.name, data.get(msg.name) + "\n\n[Comment m'avez-vous connu : " + src.value + "]"); gc('source-' + src.value.toLowerCase().replace(/[^a-z]+/g, '-')); }
+      }
+      Array.prototype.forEach.call(f.elements, function (el) { if (el.name && el.type !== 'hidden') saved[el.name] = el.value; if (el.id) savedById[el.id] = el.value; });
       // Le visiteur n'attend pas la réponse du service d'envoi (souvent plusieurs secondes)
       f.reset();
       if (f.classList.contains('cp-avis')) show('<p class="t">Merci, votre avis est bien envoyé.</p><p>Je le lis personnellement. S\'il est publié, ce sera uniquement avec votre prénom ou vos initiales, et seulement si vous l\'avez accepté.</p>');
@@ -334,7 +346,7 @@
       fetch(f.action, { method: 'POST', body: new URLSearchParams(data), mode: 'no-cors', keepalive: true })
         .catch(function () {
           // Échec : on remet le texte du visiteur et on le prévient
-          Array.prototype.forEach.call(f.elements, function (el) { if (el.name && saved[el.name] != null) el.value = saved[el.name]; });
+          Array.prototype.forEach.call(f.elements, function (el) { if (el.name && saved[el.name] != null) el.value = saved[el.name]; if (el.id && savedById[el.id] != null) el.value = savedById[el.id]; });
           show('<p class="t">Le message n\'est finalement pas parti.</p><p>Votre texte a été remis dans le formulaire : réessayez dans un instant, ou écrivez directement à <a href="mailto:contact@contre-plan.com">contact@contre-plan.com</a>.</p>', true);
           gc('formulaire-contact-echec');
         });
