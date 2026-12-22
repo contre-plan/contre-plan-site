@@ -499,7 +499,8 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fourchettes_
         FOURCH.setdefault(_slug, []).append((_r["Poste"], _r["Unité"], int(float(_r["Basse € HT"])), int(float(_r["Haute € HT"])), _srcs))
 for _s in [k for k in list(PAGE_UPDATED)] + ["analyse-devis-veranda", "analyse-devis-piscine", "analyse-devis-poele", "analyse-devis-electricite", "analyse-devis-pompe-a-chaleur", "analyse-devis-extension", "analyse-devis-ravalement-facade", "analyse-devis-cuisine", "votre-cas", "guide-tva-travaux-renovation"]: PAGE_UPDATED[_s] = "2026-10-29"
 for _s in ["analyse-devis-poele", "analyse-devis-pompe-a-chaleur"]: PAGE_UPDATED[_s] = "2026-11-01"
-for _s in ["analyse-devis-pompe-a-chaleur", "analyse-devis-isolation"]: PAGE_UPDATED[_s] = "2026-12-01"
+PAGE_UPDATED["analyse-devis-isolation"] = "2026-12-01"
+PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2026-12-22"
 def _fmt(n): return f"{n:,}".replace(",", " ")
 def fourch_html(slug):
     rows = FOURCH.get(slug)
@@ -999,6 +1000,12 @@ page("analyse-devis-pompe-a-chaleur",
  "Une pompe à chaleur mal dimensionnée ou mal posée consomme plus et dure moins. Le devis doit le montrer avant la signature.",
  """<h2>Le dimensionnement</h2>
 <p>La puissance de la pompe à chaleur doit correspondre aux besoins du logement. Un devis sérieux s'appuie sur une estimation des déperditions, pas seulement sur la surface. Trop puissante, elle fonctionne par à-coups ; pas assez, l'appoint électrique prend le relais. Demandez sur quelle base la puissance a été choisie.</p>
+<h2>Ce que je regarde en premier sur un devis de PAC air-eau</h2>
+<p><b>D'où sort la puissance.</b> Un cas lu sur un forum : une maison des années 70 qui brûle environ 1 000 litres de fioul par an, et une étude qui annonce plus de 9 kW de besoin. Or 1 000 litres, c'est à peu près 10 000 kWh, eau chaude comprise. À la louche, j'arrive plutôt autour de 5 kW. L'étude n'est pas forcément fausse : un poêle à bois ou des pièces peu chauffées peuvent expliquer l'écart. Mais il faut poser la question avant de signer.</p>
+<p>Faites le même calcul chez vous : 1 litre de fioul, c'est environ 10 kWh. Si la puissance proposée paraît énorme à côté de votre consommation, demandez pourquoi.</p>
+<p><b>La note de dimensionnement.</b> « 8 kW » sans calcul de déperditions, ça ne suffit pas. Pour la prime CEE, l'installateur doit rédiger cette note et vous la remettre dès l'engagement des travaux. Demandez-la avant de signer.</p>
+<p><b>La date de la prime.</b> Pour le <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15614" target="_blank" rel="noopener">Coup de pouce chauffage</a>, acceptez l'offre de prime avant de signer le devis. Dans l'autre sens, vous risquez de la perdre.</p>
+<p><b>Ce qui n'est pas dans le reste à payer.</b> L'enlèvement de l'ancienne cuve à fioul est parfois chiffré à part, et ça peut dépasser 1 000 €.</p>
 <h2>Les points techniques à retrouver sur le devis</h2>
 <ul><li><b>L'attestation de capacité</b> de l'entreprise pour la manipulation des fluides frigorigènes.</li>
 <li><b>Les liaisons frigorifiques</b> : longueur prévue et prix du mètre supplémentaire.</li>
