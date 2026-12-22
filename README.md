@@ -55,3 +55,8 @@ Page `commande-confirmee.html` : la référence du dépôt (CP-…) n'apparaît 
 
 ## Grille de prix (13/11/2026)
 1 devis (jusqu’à 30 000 €) 29 € ; 2 devis comparés 49 € ; 3 devis comparés 69 € ; 1 devis de 30 000 à 60 000 € 49 € ; de 60 000 à 100 000 € 69 € ; devis pour des travaux différents + 19 € ; express + 9 €. Liens Stripe dans la constante `STRIPE` de `tools/build.py`. La fiche PDF des professionnels se régénère depuis `tools/fiche-pro.html` (impression PDF A4 avec Playwright).
+
+## Page unique « Autres travaux » (décembre 2026)
+Google n'indexait plus la plupart des pages `analyse-devis-…`. Six restent détaillées (salle de bain, pompe à chaleur, isolation, toiture, fenêtres, extension). Les 15 autres sont regroupées dans `analyse-devis-autres-travaux.html`, rédigée dans `tools/autres_travaux.py`. Les anciennes adresses redirigent vers la bonne section et ne sont plus dans le sitemap : ne pas supprimer ces fichiers.
+
+Attention : `avis.html` et `contact.html` ont été modifiées à la main après leur génération. `tools/build.py` écrase ces modifications : après un build, lancer `git checkout avis.html contact.html`, sauf si leur contenu doit vraiment changer.

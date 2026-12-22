@@ -1,6 +1,8 @@
 import json, html, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nouveaux_guides as NG  # guides et pages ajoutés en octobre 2026
+import autres_travaux as AT  # page unique qui remplace 15 pages par métier (décembre 2026)
+NG.JOB_PAGES = [j for j in NG.JOB_PAGES if j["slug"] in AT.GARDEES]
 import mentions as MEN  # contrôle des mentions obligatoires (même relais que le décodeur)
 import comparateur as CMP  # comparateur de deux devis (même relais que le décodeur)
 import decodeur as DEC  # outil gratuit « Décodeur de ligne de devis » (publié seulement si DEC.DECODEUR_URL est rempli)
@@ -96,7 +98,7 @@ def FOOTER(root=""):
     return f"""<footer class="cp-foot"><div class="cp-foot-in">
 <div class="cp-foot-brand"><div class="cp-foot-logo">CONTRE-PLAN</div><p>Votre devis de travaux relu par un ingénieur BTP avant que vous signiez. 100 % à distance, indépendant de tout artisan.</p><div class="cp-socs">{soc}</div></div>
 <div class="cp-foot-col"><p>Le service</p>{L("methode.html","Ma méthode")}{L("engagements.html","Mes engagements")}{L("votre-cas.html","Votre cas est-il couvert ?")}{L("achat-avec-travaux.html","Achat avec travaux")}{L("professionnels.html","Professionnels")}{L("avis-avant-travaux.html","Avis avant travaux")}{L("exemple-rapport-contre-plan.pdf","Exemple de rapport","telechargement-exemple-rapport")}{L("index.html#tarifs","Tarifs")}{L("contact.html","Contact")}<a href="commander.html" data-goatcounter-click="clic-commander-pied">Commander une analyse</a></div>
-<div class="cp-foot-col"><p>Par travaux</p>{L("analyse-devis-salle-de-bain.html","Salle de bain")}{L("analyse-devis-pompe-a-chaleur.html","Pompe à chaleur")}{L("analyse-devis-isolation.html","Isolation")}{L("analyse-devis-toiture.html","Toiture")}{''.join(L(j['slug'] + '.html', j['kicker']) for j in NG.JOB_PAGES)}{L("cas-fictifs.html","Exemples d'analyses")}</div>
+<div class="cp-foot-col"><p>Par travaux</p>{L("analyse-devis-salle-de-bain.html","Salle de bain")}{L("analyse-devis-pompe-a-chaleur.html","Pompe à chaleur")}{L("analyse-devis-isolation.html","Isolation")}{L("analyse-devis-toiture.html","Toiture")}{''.join(L(j['slug'] + '.html', j['kicker']) for j in NG.JOB_PAGES)}{L(AT.SLUG + ".html","Tous les autres travaux")}{L("cas-fictifs.html","Exemples d'analyses")}</div>
 <div class="cp-foot-col"><p>Ressources</p>{L("guides.html","Guides")}{L("comparer-ses-devis.html","Tableau comparatif")}{L("modeles-messages-artisan.html","Modèles de messages")}{L("lexique-devis-travaux.html","Lexique")}{L("checklist-devis-travaux.pdf","Check-list PDF","telechargement-checklist")}<a href="{NEWS}" target="_blank" rel="noopener" data-goatcounter-click="clic-conseil-du-mois">Le conseil du mois par e-mail</a></div>
 </div><div class="cp-foot-bottom"><span>© 2026 Contre-Plan</span><a href="{root}mentions-legales.html" class="cp-ml">Mentions légales</a><a href="{root}cgv.html" class="cp-ml">CGV</a><a href="{root}confidentialite.html" class="cp-ml">Confidentialité</a></div></footer>"""
 
@@ -393,8 +395,8 @@ article("guide-tva-travaux-renovation",
 <p>Le taux réduit concerne les travaux qui améliorent la performance énergétique et respectent des critères techniques précis : <strong>isolation</strong> (murs, toiture, planchers, fenêtres, portes d'entrée, volets isolants), certains <strong>équipements de chauffage et d'eau chaude utilisant les énergies renouvelables</strong>, certaines <strong>VMC</strong>, la régulation du chauffage, ainsi que les travaux indissociablement liés.</p>
 <p>Attention : chaque équipement doit atteindre les performances minimales fixées par la réglementation. Le devis doit donc les préciser.</p>
 <h2>10 % : amélioration, transformation, entretien</h2>
-<p>C'est le taux de la plupart des rénovations : <strong>salle de bain, électricité, plomberie, <a href="analyse-devis-peinture.html">peinture</a>, carrelage, <a href="analyse-devis-parquet.html">parquet</a> et autres revêtements</strong>… Il s'applique à la main-d'œuvre et aux fournitures posées par l'entreprise.</p>
-<p>Attention aux <strong>cuisines et meubles de salle de bain</strong> : les meubles intégrés au bâti (adaptés à la pièce et fixés, plan de travail, évier) sont à 10 %, fourniture et pose. Les meubles standard simplement posés et l'<strong>électroménager</strong>, même encastré, restent à 20 %, y compris la main-d'œuvre pour les installer. Détail sur <a href="analyse-devis-cuisine.html">la page cuisine</a>.</p>
+<p>C'est le taux de la plupart des rénovations : <strong>salle de bain, électricité, plomberie, <a href="analyse-devis-autres-travaux.html#peinture">peinture</a>, carrelage, <a href="analyse-devis-autres-travaux.html#parquet">parquet</a> et autres revêtements</strong>… Il s'applique à la main-d'œuvre et aux fournitures posées par l'entreprise.</p>
+<p>Attention aux <strong>cuisines et meubles de salle de bain</strong> : les meubles intégrés au bâti (adaptés à la pièce et fixés, plan de travail, évier) sont à 10 %, fourniture et pose. Les meubles standard simplement posés et l'<strong>électroménager</strong>, même encastré, restent à 20 %, y compris la main-d'œuvre pour les installer. Détail sur <a href="analyse-devis-autres-travaux.html#cuisine">la page cuisine</a>.</p>
 <h2>20 % : ce qui reste au taux normal</h2>
 <ul>
 <li>Les travaux dans un logement de <strong>moins de 2 ans</strong>, la <strong>construction neuve</strong>, les <strong>extensions et surélévations</strong> quelle que soit leur surface, et les travaux de rénovation qui augmentent de <strong>plus de 10 %</strong> la surface de plancher existante.</li>
@@ -450,32 +452,24 @@ JOBS = {
          "Non. Une plaque hydrofuge résiste à l'humidité mais n'est pas étanche. En zone de douche, le devis doit prévoir un système d'étanchéité sous carrelage (liquide ou natte, selon le support), avec des bandes d'angle et autour de l'évacuation."),
         ("Pourquoi un forfait plomberie pose-t-il problème ?",
          "Parce qu'il ne dit pas ce qui est fait. Demandez le détail : alimentations et évacuations refaites ou conservées, matériaux, raccordements, robinets d'arrêt accessibles. Sans ce détail, impossible de comparer deux devis ni de contester un oubli."),
-        ("Comment faire relire mon devis de salle de bain ?",
-         "Commandez l'analyse en ligne et envoyez votre devis en PDF ou en photo. Vous recevez sous 48 h un rapport qui reprend chaque poste : prix, quantités, oublis, TVA et questions à poser à l'artisan avant de signer."),
     ]),
     "analyse-devis-pompe-a-chaleur": ("Analyse de devis de pompe à chaleur", [
         ("Comment savoir si la puissance de la pompe à chaleur est adaptée ?",
          "Demandez sur quelle base elle a été choisie. Un dimensionnement sérieux part des déperditions du logement (isolation, volume, zone climatique, température de départ des émetteurs), pas seulement de la surface habitable."),
         ("L'entreprise doit-elle être RGE ?",
          "Oui si vous comptez sur MaPrimeRénov' ou sur une prime CEE : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes."),
-        ("Comment faire relire mon devis de pompe à chaleur ?",
-         "Commandez l'analyse en ligne et envoyez votre devis en PDF ou en photo. Le rapport, livré sous 48 h, vérifie le dimensionnement annoncé, les postes techniques oubliés, la TVA et les aides déduites."),
     ]),
     "analyse-devis-isolation": ("Analyse de devis d'isolation", [
         ("Quelle résistance thermique doit figurer sur un devis d'isolation des combles ?",
          "La résistance thermique (R, en m².K/W) de l'isolant posé doit être écrite noir sur blanc, avec la marque, la référence et l'épaisseur. Pour les aides, il faut au moins R = 7 en combles perdus et R = 6 en rampants."),
         ("Le prix au m² suffit-il pour comparer deux devis d'isolation ?",
          "Non. Sans résistance thermique, épaisseur après tassement et préparation prévue (retrait de l'ancien isolant, traitement des spots et des conduits), deux prix au m² ne parlent pas de la même chose."),
-        ("Comment faire relire mon devis d'isolation ?",
-         "Commandez l'analyse en ligne et envoyez votre devis en PDF ou en photo. Le rapport, livré sous 48 h, vérifie les surfaces, la performance de l'isolant, l'éligibilité aux aides et la TVA."),
     ]),
     "analyse-devis-toiture": ("Analyse de devis de toiture", [
         ("Que signifie « selon état » sur un devis de toiture ?",
          "Que le prix final n'est pas connu. Demandez un prix unitaire (au mètre de chevron, de liteau, au m² de volige) et un plafond au-delà duquel l'entreprise doit vous prévenir avant d'engager des travaux supplémentaires."),
         ("Faut-il une autorisation pour refaire sa toiture ?",
          "Une réfection à l'identique n'en demande en général pas. Si l'aspect extérieur change (matériau, couleur, ajout de fenêtres de toit), une déclaration préalable en mairie est en principe nécessaire, et le PLU peut imposer des règles."),
-        ("Comment faire relire mon devis de toiture ?",
-         "Commandez l'analyse en ligne et envoyez votre devis en PDF ou en photo. Le rapport, livré sous 48 h, vérifie les surfaces, l'échafaudage, la zinguerie, les lignes « selon état » et les questions à poser au couvreur."),
     ]),
 }
 
@@ -511,7 +505,7 @@ def fourch_html(slug):
     tr = "".join(f"<tr><td>{html.escape(p)}</td><td class='n'>{_fmt(a)} à {_fmt(b)} {u.get(un, '€ HT / ' + un)}</td></tr>" for p, un, a, b, _ in rows)
     srcs = sorted({x for *_, ss in rows for x in ss})
     return ('<h2>Ordres de grandeur de prix en 2026</h2>'
-            '<p>Fourchettes indicatives constatées en France métropolitaine, fourniture et pose sauf mention contraire, avant aides. En outre-mer et en Corse, l’acheminement des matériaux rend souvent les prix plus élevés : ces fourchettes y restent un simple repère. Les prix varient selon la région, l’accès au chantier, l’état de l’existant et les produits choisis : un devis hors de ces fourchettes n’est pas forcément anormal, mais il mérite une explication.</p>'
+            '<p>Repères en France métropolitaine, pose comprise sauf mention, avant aides. Hors de ces fourchettes, un prix mérite une explication, pas forcément un refus.</p>'
             f'<table class="cp-fourch"><thead><tr><th>Poste</th><th>Ordre de grandeur</th></tr></thead><tbody>{tr}</tbody></table>'
             f'<p class="cp-src">Sources : guides de prix publics 2025-2026 ({", ".join(srcs)}), recoupés ; montants convertis en HT.</p>')
 
@@ -525,9 +519,9 @@ def _om(slug, body):
     n = body.find("<h2>Exemple de ligne")
     note = OM_NOTE_NEUF if slug in OM_NEUF else OM_NOTE
     return body[:n] + note + body[n:] if n != -1 else body + note
-OM_NOTE_NEUF = '<p class="cp-om"><b>En outre-mer</b> : en Guadeloupe, en Martinique et à La Réunion, ces travaux qui créent de la surface suivent en principe le taux normal de 8,5 % (le taux de 2,1 % vise la rénovation d\'un logement existant) ; en Guyane et à Mayotte, la TVA ne s\'applique pas pour l\'instant. Détails dans <a href="guide-tva-travaux-renovation.html#outre-mer">le guide TVA</a>.</p>'
+OM_NOTE_NEUF = '<p class="cp-om"><b>En outre-mer</b>, ces travaux qui créent de la surface suivent d\'autres taux de TVA : voir <a href="guide-tva-travaux-renovation.html#outre-mer">le guide TVA</a>.</p>'
 OM_NEUF = {"analyse-devis-extension", "analyse-devis-veranda", "analyse-devis-piscine"}
-OM_NOTE = '<p class="cp-om"><b>En outre-mer</b> : en Guadeloupe, en Martinique et à La Réunion, les travaux de rénovation d\'un logement de plus de 2 ans relèvent en principe du taux de 2,1 %, et le taux normal y est de 8,5 % ; en Guyane et à Mayotte, la TVA ne s\'applique pas pour l\'instant. Détails dans <a href="guide-tva-travaux-renovation.html#outre-mer">le guide TVA</a>.</p>'
+OM_NOTE = '<p class="cp-om"><b>En outre-mer</b>, les taux de TVA sont différents : voir <a href="guide-tva-travaux-renovation.html#outre-mer">le guide TVA</a>.</p>'
 
 # Pages de travaux où le devis dépasse souvent 30 000 € : rappel des prix fixes des gros devis.
 GROS_DEVIS = {"analyse-devis-extension", "analyse-devis-toiture", "analyse-devis-mur-porteur", "analyse-devis-piscine", "analyse-devis-veranda", "analyse-devis-ravalement-facade"}
@@ -874,7 +868,7 @@ article("guide-lave-linge-seche-linge-salle-de-bain",
 <p>Un rideau, une porte de douche coulissante ou un pare-baignoire pivotant ne comptent pas. Pour une vitre fixe du commerce, je reste prudent : vérifiez sa hauteur et sa fixation, et faites valider le tracé par l'électricien avant la commande.</p>
 <div class="note"><p><strong>Cas fictif :</strong> le plan montre un lave-linge à 40 cm d'un receveur, derrière une porte vitrée coulissante. La porte ne coupe pas le volume 2. Je ne signerais pas ce plan en l'état : il faut éloigner la machine ou prévoir une vraie séparation, puis refaire la mesure.</p></div>
 <h2>Quels circuits électriques le devis doit-il prévoir ?</h2>
-<p>Chaque machine a son <a href="analyse-devis-electricite.html">circuit spécialisé</a>, c'est-à-dire une ligne qui part du tableau et ne sert qu'à elle. Une prise déjà en place près du meuble ne prouve pas que ce circuit existe. Une multiprise ou un seul circuit partagé entre les deux machines ne répondent pas à ce besoin. Voici les repères donnés par Legrand.</p>
+<p>Chaque machine a son <a href="analyse-devis-autres-travaux.html#electricite">circuit spécialisé</a>, c'est-à-dire une ligne qui part du tableau et ne sert qu'à elle. Une prise déjà en place près du meuble ne prouve pas que ce circuit existe. Une multiprise ou un seul circuit partagé entre les deux machines ne répondent pas à ce besoin. Voici les repères donnés par Legrand.</p>
 <ul>
 <li><strong>Lave-linge :</strong> un disjoncteur de 20 A au maximum, des conducteurs de 2,5 mm² au minimum et un interrupteur différentiel 30 mA de type A.</li>
 <li><strong>Sèche-linge :</strong> son propre disjoncteur de 20 A au maximum et des conducteurs de 2,5 mm² au minimum. Le différentiel 30 mA peut être de type AC, le type A étant préférable.</li>
@@ -1074,6 +1068,15 @@ for j in NG.JOB_PAGES:
     JOBS[j["slug"]] = (j["service"], j["faq"])
     page(j["slug"], j["title"], j["h1"], j["desc"], j["lead"], j["body"] + cta_type(j["cta"]), j["kicker"])
 
+# ---------- Page unique « Autres travaux » et redirections des 15 anciennes pages
+def _prix_courts(slug):
+    u = {"m²":"€ HT/m²","u":"€ HT","forfait":"€ HT","ml":"€ HT/ml","m² habitable":"€ HT/m² habitable"}
+    return [(html.escape(p), f"{_fmt(a)} à {_fmt(b)} {u.get(un, '€ HT/' + un)}") for p, un, a, b, _ in FOURCH.get(slug, [])]
+PAGE_UPDATED[AT.SLUG] = "2026-12-22"
+page(AT.SLUG, AT.TITLE, AT.H1, AT.DESC, AT.LEAD, '<!-- cp-om -->' + AT.corps(_prix_courts) + GROS_NOTE + cta_type("de travaux"), "Autres travaux")
+for _s in AT.SLUGS:
+    open(os.path.join(OUT, _s + ".html"), "w", encoding="utf-8").write(AT.redirection(_s.replace("analyse-devis-", "")))
+
 # ---------- Votre cas est-il couvert ?
 page("votre-cas",
  "Votre devis est-il couvert par l'analyse ? | Contre-Plan",
@@ -1081,10 +1084,10 @@ page("votre-cas",
  "Quels devis de travaux Contre-Plan analyse, lesquels se voient au cas par cas, et vers qui aller quand ce n'est pas le bon service.",
  "Avant de commander, vérifiez que l'analyse correspond à votre situation. En cas de doute, le pré-diagnostic gratuit vous répond sous 24 h, sans compte ni paiement.",
  """<h2>Oui, j'analyse ces devis</h2>
-<ul><li><b>Rénovation intérieure</b> : salle de bain, douche, cuisine (y compris de grande enseigne), sols et <a href="analyse-devis-parquet.html">parquet</a>, <a href="analyse-devis-carrelage.html">carrelage</a>, <a href="analyse-devis-peinture.html">peinture</a>, <a href="analyse-devis-plomberie-chauffe-eau.html">plomberie, chauffe-eau</a>, électricité.</li>
-<li><b>Énergie</b> : isolation, pompe à chaleur, climatisation, <a href="analyse-devis-poele.html">poêle à bois ou à granulés</a>, chaudière, fenêtres, ventilation, <a href="analyse-devis-panneaux-solaires.html">panneaux photovoltaïques</a>, avec la vérification de la TVA, du RGE et des primes annoncées. Pour le photovoltaïque, méfiez-vous du démarchage et vérifiez la qualification de l'installateur dans l'annuaire officiel des entreprises RGE.</li>
-<li><b>Extérieur</b> : toiture, ravalement d'une maison, terrasse, clôture, portail, <a href="analyse-devis-veranda.html">véranda</a>, <a href="analyse-devis-piscine.html">piscine</a>, <a href="analyse-devis-fosse-septique.html">fosse septique et assainissement individuel</a>.</li>
-<li><b>Structure et agrandissement</b> : <a href="analyse-devis-mur-porteur.html">ouverture de mur porteur</a>, extension, surélévation, aménagement de combles. Je vérifie que le devis prévoit et chiffre l'étude d'un bureau d'études et les ouvrages nécessaires ; je ne fais pas le calcul de structure moi-même. Pour un devis de 30 000 à 60 000 €, l'analyse coûte 49 € ; de 60 000 à 100 000 €, 69 €. Au-delà, le prix est annoncé au pré-diagnostic gratuit, avant toute commande.</li>
+<ul><li><b>Rénovation intérieure</b> : salle de bain, douche, cuisine (y compris de grande enseigne), sols et <a href="analyse-devis-autres-travaux.html#parquet">parquet</a>, <a href="analyse-devis-autres-travaux.html#carrelage">carrelage</a>, <a href="analyse-devis-autres-travaux.html#peinture">peinture</a>, <a href="analyse-devis-autres-travaux.html#plomberie-chauffe-eau">plomberie, chauffe-eau</a>, électricité.</li>
+<li><b>Énergie</b> : isolation, pompe à chaleur, climatisation, <a href="analyse-devis-autres-travaux.html#poele">poêle à bois ou à granulés</a>, chaudière, fenêtres, ventilation, <a href="analyse-devis-autres-travaux.html#panneaux-solaires">panneaux photovoltaïques</a>, avec la vérification de la TVA, du RGE et des primes annoncées. Pour le photovoltaïque, méfiez-vous du démarchage et vérifiez la qualification de l'installateur dans l'annuaire officiel des entreprises RGE.</li>
+<li><b>Extérieur</b> : toiture, ravalement d'une maison, terrasse, clôture, portail, <a href="analyse-devis-autres-travaux.html#veranda">véranda</a>, <a href="analyse-devis-autres-travaux.html#piscine">piscine</a>, <a href="analyse-devis-autres-travaux.html#fosse-septique">fosse septique et assainissement individuel</a>.</li>
+<li><b>Structure et agrandissement</b> : <a href="analyse-devis-autres-travaux.html#mur-porteur">ouverture de mur porteur</a>, extension, surélévation, aménagement de combles. Je vérifie que le devis prévoit et chiffre l'étude d'un bureau d'études et les ouvrages nécessaires ; je ne fais pas le calcul de structure moi-même. Pour un devis de 30 000 à 60 000 €, l'analyse coûte 49 € ; de 60 000 à 100 000 €, 69 €. Au-delà, le prix est annoncé au pré-diagnostic gratuit, avant toute commande.</li>
 <li><b>Outre-mer</b> : les devis de Guadeloupe, de Martinique, de La Réunion, de Guyane et de Mayotte, au même prix, avec les règles de TVA propres à ces territoires (<a href="guide-tva-travaux-renovation.html#outre-mer">voir le guide TVA</a>).</li>
 <li><b>Devis déjà signé</b>, tant que vous êtes dans le délai de rétractation : l'analyse vous aide à décider de confirmer ou non (<a href="guide-annuler-devis-signe-retractation.html">vos droits</a>).</li></ul>
 <h2>Au cas par cas : demandez d'abord le pré-diagnostic</h2>
@@ -1112,7 +1115,7 @@ page("achat-avec-travaux",
 <ul><li><b>Un budget travaux complet</b> : les postes oubliés (dépose, évacuation, reprises, raccordements) sont repérés avant que le prêt soit dimensionné.</li>
 <li><b>Des devis comparables</b> : si vous avez plusieurs devis pour les mêmes travaux, les formules « devis comparés » les mettent face à face, poste par poste.</li>
 <li><b>Les bonnes questions</b> à poser aux entreprises avant de les retenir.</li></ul>
-<p>Maison non raccordée au tout-à-l'égout ? Regardez le diagnostic d'assainissement du dossier de vente : si l'installation est non conforme, vous aurez en principe un an après l'achat pour faire les travaux. Mieux vaut avoir un devis avant de signer : voir <a href="analyse-devis-fosse-septique.html">l'analyse d'un devis d'assainissement</a>.</p>
+<p>Maison non raccordée au tout-à-l'égout ? Regardez le diagnostic d'assainissement du dossier de vente : si l'installation est non conforme, vous aurez en principe un an après l'achat pour faire les travaux. Mieux vaut avoir un devis avant de signer : voir <a href="analyse-devis-autres-travaux.html#fosse-septique">l'analyse d'un devis d'assainissement</a>.</p>
 <p>Le rapport n'est pas une expertise et n'a pas de valeur officielle pour la banque : il vous sert à faire corriger les devis avant de les joindre à votre dossier.</p>
 <h2>Plusieurs lots de travaux</h2>
 <p>Chaque devis transmis est analysé : formule 1 devis, puis + 19 € par devis pour des travaux différents (67 € pour trois devis, par exemple). Pour une rénovation complète en plusieurs lots ou un devis tous corps d'état, demandez d'abord le <a href="contact.html?sujet=prediagnostic">pré-diagnostic gratuit</a> : je vous dis comment ils seront traités avant toute commande.</p>
@@ -1376,7 +1379,8 @@ t_cards = "".join(rcard(h_, "Par travaux", t_, d_, "Ce que je vérifie") for h_,
  ("analyse-devis-pompe-a-chaleur.html", "Pompe à chaleur", "Dimensionnement, liaisons, condensats, RGE et TVA."),
  ("analyse-devis-isolation.html", "Isolation", "Résistance thermique, surface, pare-vapeur, points singuliers."),
  ("analyse-devis-toiture.html", "Toiture", "Surface, échafaudage, zinguerie, charpente, amiante.")] + [
- (j["slug"] + ".html", j["kicker"], j["card"]) for j in NG.JOB_PAGES])
+ (j["slug"] + ".html", j["kicker"], j["card"]) for j in NG.JOB_PAGES] + [
+ (AT.SLUG + ".html", "Tous les autres travaux", "Cuisine, électricité, carrelage, façade, terrasse, piscine, poêle : 15 métiers sur une page.")])
 o_cards = "".join([
  (rcard("comparer-deux-devis.html", "Outil gratuit", "Comparateur automatique de deux devis", "Envoyez vos deux devis : les écarts poste par poste et les questions à poser.", "Comparer mes devis") if DEC.DECODEUR_URL else ""),
  (rcard("verifier-mentions-devis.html", "Outil gratuit", "Contrôle des mentions du devis", "Envoyez la photo de votre devis : les mentions présentes, incomplètes ou absentes.", "Contrôler mon devis") if DEC.DECODEUR_URL else ""),

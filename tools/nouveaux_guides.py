@@ -434,7 +434,7 @@ JOB_PAGES.append(dict(
 <ul><li><b>La référence du carrelage</b> (format, épaisseur, classement d'usage et antidérapant si besoin), ou un prix de fourniture plafond si vous le choisissez plus tard.</li>
 <li><b>La colle</b> adaptée au support et au format, le type de pose (simple ou double encollage pour les grands formats) et les joints.</li>
 <li><b>En pièce humide</b> : l'étanchéité sous carrelage en zone de douche, à chiffrer à part.</li>
-<li><b>En extérieur</b> : un carrelage résistant au gel et une pente pour l'écoulement des eaux. Voir aussi <a href="analyse-devis-terrasse.html">la page terrasse</a>.</li></ul>
+<li><b>En extérieur</b> : un carrelage résistant au gel et une pente pour l'écoulement des eaux. Voir aussi <a href="analyse-devis-autres-travaux.html#terrasse">la page terrasse</a>.</li></ul>
 <h2>La TVA</h2>
 <p>Dans un logement achevé depuis plus de 2 ans, la pose de carrelage relève en principe du taux de 10 %, fourniture comprise quand elle est facturée par l'entreprise.</p>
 <h2>Exemple de ligne à faire préciser</h2>
@@ -676,7 +676,7 @@ JOB_PAGES.append(dict(
 <h2>Logement ancien : la question du plomb</h2>
 <p>Dans un logement construit avant 1949, d'anciennes couches de peinture peuvent contenir du plomb. Si vous avez un constat de risque d'exposition au plomb (CREP), donnez-le à l'entreprise. Poncer ou décaper ces peintures sans précaution disperse des poussières toxiques : le devis doit alors prévoir une méthode adaptée.</p>
 <h2>La TVA</h2>
-<p>Dans un logement achevé depuis plus de 2 ans, la peinture relève en principe du taux de 10 %, fourniture comprise quand l'entreprise fournit la peinture. Si vous achetez vous-même la peinture, elle reste à 20 % et seule la main-d'œuvre est à 10 %. Dans un logement neuf, c'est 20 %. Détails dans <a href="guide-tva-travaux-renovation.html">le guide TVA</a>. Pour l'extérieur de la maison, voir <a href="analyse-devis-ravalement-facade.html">l'analyse d'un devis de ravalement</a>.</p>
+<p>Dans un logement achevé depuis plus de 2 ans, la peinture relève en principe du taux de 10 %, fourniture comprise quand l'entreprise fournit la peinture. Si vous achetez vous-même la peinture, elle reste à 20 % et seule la main-d'œuvre est à 10 %. Dans un logement neuf, c'est 20 %. Détails dans <a href="guide-tva-travaux-renovation.html">le guide TVA</a>. Pour l'extérieur de la maison, voir <a href="analyse-devis-autres-travaux.html#ravalement-facade">l'analyse d'un devis de ravalement</a>.</p>
 <h2>Exemple de ligne à faire préciser</h2>
 <p>« Peinture séjour, murs et plafond : 1 450 € TTC. » Combien de m² ? Quelle préparation, quel état de finition ? Combien de couches, de quelle peinture ? À demander : le détail par surface, l'état de finition visé et la référence de la peinture.</p>
 """,
@@ -757,7 +757,7 @@ JOB_PAGES.append(dict(
 <li><b>La découpe des portes</b> si le sol monte de quelques millimètres.</li>
 <li><b>La finition du bois</b> : vitrifié, huilé, verni, et le nombre de couches s'il est posé brut.</li></ul>
 <h2>La TVA</h2>
-<p>Dans un logement achevé depuis plus de 2 ans, la pose d'un parquet par une entreprise relève en principe du taux de 10 %, fourniture comprise. Le parquet que vous achetez vous-même reste à 20 %. Détails dans <a href="guide-tva-travaux-renovation.html">le guide TVA</a>, et pour un sol carrelé, voir <a href="analyse-devis-carrelage.html">l'analyse d'un devis de carrelage</a>.</p>
+<p>Dans un logement achevé depuis plus de 2 ans, la pose d'un parquet par une entreprise relève en principe du taux de 10 %, fourniture comprise. Le parquet que vous achetez vous-même reste à 20 %. Détails dans <a href="guide-tva-travaux-renovation.html">le guide TVA</a>, et pour un sol carrelé, voir <a href="analyse-devis-autres-travaux.html#carrelage">l'analyse d'un devis de carrelage</a>.</p>
 <h2>Exemple de ligne à faire préciser</h2>
 <p>« Pose parquet chêne contrecollé 45 m², préparation du sol comprise : 3 900 € TTC. » Quel mode de pose ? Que comprend la préparation : ragréage, mesure d'humidité, dépose de l'ancien sol ? Plinthes et seuils compris ? À demander : la référence du parquet et de la sous-couche, et le détail de la préparation du support.</p>
 """,
