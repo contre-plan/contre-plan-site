@@ -497,6 +497,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fourchettes_
         FOURCH.setdefault(_slug, []).append((_r["Poste"], _r["Unité"], int(float(_r["Basse € HT"])), int(float(_r["Haute € HT"])), _srcs))
 for _s in [k for k in list(PAGE_UPDATED)] + ["analyse-devis-veranda", "analyse-devis-piscine", "analyse-devis-poele", "analyse-devis-electricite", "analyse-devis-pompe-a-chaleur", "analyse-devis-extension", "analyse-devis-ravalement-facade", "analyse-devis-cuisine", "votre-cas", "guide-tva-travaux-renovation"]: PAGE_UPDATED[_s] = "2026-10-29"
 for _s in ["analyse-devis-poele", "analyse-devis-pompe-a-chaleur"]: PAGE_UPDATED[_s] = "2026-11-01"
+PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2026-12-22"
 def _fmt(n): return f"{n:,}".replace(",", " ")
 def fourch_html(slug):
     rows = FOURCH.get(slug)
@@ -997,7 +998,7 @@ page("analyse-devis-pompe-a-chaleur",
  """<h2>Le dimensionnement</h2>
 <p>La puissance de la pompe à chaleur doit correspondre aux besoins du logement. Un devis sérieux s'appuie sur une estimation des déperditions, pas seulement sur la surface. Trop puissante, elle fonctionne par à-coups ; pas assez, l'appoint électrique prend le relais. Demandez sur quelle base la puissance a été choisie.</p>
 <h2>Ce que je regarde en premier sur un devis de PAC air-eau</h2>
-<p><b>D'où sort la puissance.</b> Un cas lu sur un forum : une maison des années 70 qui brûle environ 1 000 litres de fioul par an, et une étude qui annonce plus de 9 kW de besoin. Or 1 000 litres, c'est à peu près 10 000 kWh, eau chaude comprise. À la louche, j'arrive plutôt autour de 5 kW. L'étude n'est pas forcément fausse : un poêle à bois ou des pièces peu chauffées peuvent expliquer l'écart. Mais il faut poser la question avant de signer.</p>
+<p><b>D'où sort la puissance.</b> Un cas lu sur un forum : une maison des années 70 qui brûle environ 1 000 litres de fioul par an, et une étude qui annonce plus de 9 kW de besoin. Or 1 000 litres, c'est à peu près 10 000 kWh, eau chaude comprise. À la louche, j'arrive plutôt autour de 5 kW. L'étude n'est pas forcément fausse : un poêle à bois ou des pièces peu chauffées peuvent expliquer l'écart. Mais il faut poser la question avant de signer.</p>
 <p>Faites le même calcul chez vous : 1 litre de fioul, c'est environ 10 kWh. Si la puissance proposée paraît énorme à côté de votre consommation, demandez pourquoi.</p>
 <p><b>La note de dimensionnement.</b> « 8 kW » sans calcul de déperditions, ça ne suffit pas. Pour la prime CEE, l'installateur doit rédiger cette note et vous la remettre dès l'engagement des travaux. Demandez-la avant de signer.</p>
 <p><b>La date de la prime.</b> Pour le <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15614" target="_blank" rel="noopener">Coup de pouce chauffage</a>, acceptez l'offre de prime avant de signer le devis. Dans l'autre sens, vous risquez de la perdre.</p>
@@ -1079,7 +1080,6 @@ def _prix_courts(slug):
     u = {"m²":"€ HT/m²","u":"€ HT","forfait":"€ HT","ml":"€ HT/ml","m² habitable":"€ HT/m² habitable"}
     return [(html.escape(p), f"{_fmt(a)} à {_fmt(b)} {u.get(un, '€ HT/' + un)}") for p, un, a, b, _ in FOURCH.get(slug, [])]
 PAGE_UPDATED[AT.SLUG] = "2026-12-22"
-PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2026-12-22"
 page(AT.SLUG, AT.TITLE, AT.H1, AT.DESC, AT.LEAD, '<!-- cp-om -->' + AT.corps(_prix_courts) + GROS_NOTE + cta_type("de travaux"), "Autres travaux")
 for _s in AT.SLUGS:
     open(os.path.join(OUT, _s + ".html"), "w", encoding="utf-8").write(AT.redirection(_s.replace("analyse-devis-", "")))
