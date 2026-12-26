@@ -1,0 +1,67 @@
+1
+00:00:00,150 --> 00:00:02,065
+Combles aménageables : pas aménagés.
+
+2
+00:00:02,065 --> 00:00:03,981
+Une option peut tenir en
+
+3
+00:00:03,981 --> 00:00:05,130
+une seule ligne.
+
+4
+00:00:05,680 --> 00:00:07,521
+Cette ligne dit possible plus
+
+5
+00:00:07,521 --> 00:00:09,362
+tard, pas ce qui est
+
+6
+00:00:09,362 --> 00:00:09,730
+posé.
+
+7
+00:00:10,280 --> 00:00:12,305
+Sous 1,80 mètre de haut,
+
+8
+00:00:12,305 --> 00:00:14,330
+la surface ne compte pas.
+
+9
+00:00:14,880 --> 00:00:16,721
+Sans détail, vous payez l'option,
+
+10
+00:00:16,721 --> 00:00:18,562
+puis les travaux restants en
+
+11
+00:00:18,562 --> 00:00:18,930
+supplément.
+
+12
+00:00:19,480 --> 00:00:21,309
+Faites écrire le posé, le
+
+13
+00:00:21,309 --> 00:00:23,138
+reste à payer et la
+
+14
+00:00:23,138 --> 00:00:23,870
+surface utile.
+
+15
+00:00:24,420 --> 00:00:26,663
+Option sans détail écrit, pas
+
+16
+00:00:26,663 --> 00:00:28,906
+de prix. Enregistrez ce post
+
+17
+00:00:28,906 --> 00:00:30,700
+pour votre prochain devis.
