@@ -1,0 +1,53 @@
+{
+ "date": "2027-01-01",
+ "episode": 76,
+ "sujet": "Ordre des travaux : isolation d'abord, chauffage ensuite, ce que le devis doit écrire (reformulation élargie de « PAC posée avant l'isolation », idée Notion)",
+ "vente": true,
+ "titre": "Chauffage avant isolation : le devis doit le dire",
+ "tiktok_text": "On isole d'abord, puis on chauffe.\n\nChiffres d'illustration : un devis affiche 11 500 € de pompe à chaleur et 4 500 € d'isolation des combles. Il chiffre la machine. Il ne dit presque jamais dans quel ordre le reste sera fait.\n\nL'Ademe conseille de commencer par l'isolation : le toit, puis les murs, le plancher bas et les fenêtres. La ventilation se revoit en même temps. Le chauffage vient en dernier. Posée trop tôt, une pompe à chaleur peut être calculée pour la maison d'avant travaux, qui perd plus de chaleur que celle d'après.\n\nRègle à retenir : isolation d'abord, chauffage ensuite, en principe. Faites écrire l'ordre des étapes et la maison retenue pour le calcul de puissance.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis.\n\nProchain épisode : « En option » sur un devis, obligatoire ou facultatif ?\n\nFaites relire votre devis par un ingénieur BTP avant de signer, lien en bio.\n\n#devistravaux #renovationmaison #travaux #isolation #pompeachaleur",
+ "instagram_text": "Chauffage avant isolation : le devis doit le dire\n\nOn isole d'abord, puis on chauffe.\n\nChiffres d'illustration : un devis affiche 11 500 € de pompe à chaleur et 4 500 € d'isolation des combles. Il chiffre la machine. Il ne dit presque jamais dans quel ordre le reste sera fait.\n\nL'Ademe conseille de commencer par l'isolation : le toit, puis les murs, le plancher bas et les fenêtres. La ventilation se revoit en même temps. Le chauffage vient en dernier. Posée trop tôt, une pompe à chaleur peut être calculée pour la maison d'avant travaux, qui perd plus de chaleur que celle d'après.\n\nRègle à retenir : isolation d'abord, chauffage ensuite, en principe. Faites écrire l'ordre des étapes et la maison retenue pour le calcul de puissance.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis.\n\nProchain épisode : « En option » sur un devis, obligatoire ou facultatif ?\n\nFaites relire votre devis par un ingénieur BTP avant de signer, lien en bio.\n\n#devistravaux #renovationmaison #travaux #isolation #pompeachaleur",
+ "tiktok_images": [
+  "tk1.jpg",
+  "tk2.jpg",
+  "tk3.jpg",
+  "tk4.jpg",
+  "tk5.jpg",
+  "tk6.jpg"
+ ],
+ "instagram_images": [
+  "igj1.jpg",
+  "igj2.jpg",
+  "igj3.jpg",
+  "igj4.jpg",
+  "igj5.jpg",
+  "igj6.jpg"
+ ],
+ "reel": "reel.mp4",
+ "cover": "cover.jpg",
+ "story": "story.jpg",
+ "note": 9,
+ "note_relecteur": null,
+ "note_gemini": null,
+ "exactitude": 2,
+ "conformite": 1,
+ "tiktok_format": "carrousel",
+ "format": "verdict",
+ "note_detail": "accroche 2/2, une idée par slide 2/2, clarté 1,5/2, exactitude 2/2, conformité 1/1, envie d'enregistrer 0,5/1",
+ "accroche_type": "verdict",
+ "point_faible": "Sujet centré chauffage et PAC, proche de #50 et #68 ; slide 4 avec ruban ATTENTION automatique.",
+ "slides_resume": [
+  "On isole d'abord, puis on chauffe.",
+  "Le chauffage chiffre la machine",
+  "Calculée pour la maison d'avant",
+  "Ce que conseille l'Ademe",
+  "À faire écrire au devis",
+  "Isolation d'abord, chauffage ensuite."
+ ],
+ "regle_verifiee": "Ademe (agirpourlatransition.ademe.fr, ordre des travaux de rénovation) lue : isolation d'abord (toit, murs, plancher bas, fenêtres), ventilation revue en même temps, chauffage en dernier ; conséquence sur la puissance présentée comme prudence (« peut »), non sourcée – Gemini : non disponible",
+ "reprise": null,
+ "source_idee": "https://app.notion.com/p/4461766a7d4a810ca9c5d9ff24437352",
+ "reponses": [],
+ "voix_off": "On isole d'abord, on chauffe ensuite. Voilà l'ordre conseillé. Sur un devis, la ligne chauffage chiffre la machine, pas l'ordre des travaux. Posée avant l'isolation, la puissance peut viser une maison qui perdra moins de chaleur ensuite. L'Ademe conseille l'isolation d'abord, la ventilation avec, et le chauffage en dernier. Faites écrire l'ordre des étapes, la maison retenue pour le calcul, et la ventilation. Faites relire votre devis par un ingénieur BTP avant de signer. Enregistrez ce post pour votre prochain devis.",
+ "youtube": null,
+ "pinterest": null
+}
