@@ -203,7 +203,7 @@ FAQS = {
 UPDATED = {'guide-artisan-retard-chantier-que-faire': "2026-11-11", 'guide-acompte-paiement-devis-travaux': "2026-10-26", 'guide-bien-demander-ses-devis': "2026-10-26", 'guide-mentions-obligatoires-devis': "2026-10-26", 'guide-oublis-devis-salle-de-bain': "2026-10-26", 'guide-reception-travaux-reserves': "2026-10-26", 'guide-tva-travaux-renovation': "2026-10-26"}
 for _s in ['guide-tva-travaux-renovation','guide-mentions-obligatoires-devis','guide-reception-travaux-reserves','guide-verifier-assurance-decennale','guide-negocier-devis-travaux','guide-depassement-devis-travaux-supplementaires','guide-annuler-devis-signe-retractation']:
     UPDATED[_s] = "2026-10-27"  # relecture et corrections du 27/10/2026
-UPDATED['guide-mentions-obligatoires-devis'] = "2026-12-01"
+UPDATED['guide-mentions-obligatoires-devis'] = "2027-01-01"
 SANS_CTA_HAUT = {"guide-constat-retard-chantier", "guide-artisan-retard-chantier-que-faire", "guide-artisan-injoignable-apres-acompte", "guide-reception-travaux-reserves"}  # chantier déjà en cours : pas d'appel « devis »
 GUIDE_CTA_HAUT = '<p class="cp-guide-cta">Vous avez déjà un devis ? Je le relis ligne par ligne : 29 €, rapport sous 48 h. <a href="commander.html" data-goatcounter-click="clic-guide-haut">Faire analyser mon devis →</a></p>\n'
 AUTEUR = "Rédigé par <a href=\"methode.html\">Arthur Demange, ingénieur BTP</a> (diplômé de l'ESITC de Metz, 10 ans dans le BTP, stages et jobs d'été compris, environ 1 000 devis lus)"
@@ -218,6 +218,7 @@ LINKS = {
     'guide-reception-travaux-reserves': [(SP + "F2958", "Garanties après la réception des travaux")],
     'guide-artisan-retard-chantier-que-faire': [(SP + "F2533", "Devis et contrat avant des travaux"), (SP + "F1736", "Conciliateur de justice"), ("https://www.inc-conso.fr/content/vous-mettez-en-demeure-un-artisan-de-terminer-les-travaux", "Mettre en demeure un artisan de terminer les travaux (INC)")],
     'guide-lave-linge-seche-linge-salle-de-bain': [("https://www.promotelec.com/particuliers/fiche/tout-savoir-sur-les-normes-electriques-de-votre-salle-de-bains/", "Les normes électriques de la salle de bains (Promotelec)"), ("https://qualiteconstruction.com/wp-content/uploads/2024/05/Fiche-Qualite-Reglementaire-D01-VMC-Simple-Flux-Autoreglable-Hygroreglable-Types-A-B-AQC.pdf", "Fiche VMC simple flux (Agence qualité construction)"), ("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
+    'guide-refaire-sol-maison-ancienne-humide': [("https://www.culture.gouv.fr/Media/medias-creation-rapide/6-bati-ancien-se-mefier-de-l-eau-qui-dort.pdf", "Se méfier de l'eau qui dort : la gestion de l'eau dans le bâti ancien (parc du Gâtinais français)"), ("https://www.parc-loire-anjou-touraine.fr/sites/default/files/2020-04/fiche-5-traiter-lhumidite.pdf", "Traiter l'humidité (parc Loire-Anjou-Touraine)"), ("https://www.parc-loire-anjou-touraine.fr/sites/default/files/2020-04/fiche-8-du-sol-au-plafond.pdf", "Du sol au plafond (parc Loire-Anjou-Touraine)")],
     'guide-artisan-injoignable-apres-acompte': [(SP + "F31187", "Acompte, arrhes, avance : quelles différences ?"), (SP + "F47157", "SignalConso : signaler un problème avec un professionnel"), (SP + "F1520", "Escroquerie : que faire, porter plainte")],
     'guide-mentions-obligatoires-devis': [(SP + "F2533", "Devis et contrat avant des travaux"), ("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
     'guide-acompte-paiement-devis-travaux': [(SP + "F31187", "Acompte, arrhes, avance : quelles différences ?"), ("https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vente-hors-etablissement-soyez-vigilant", "Vente hors établissement (DGCCRF)")],
@@ -230,7 +231,7 @@ LINKS = {
     'analyse-devis-fenetres': [(SP + "F35083", "MaPrimeRénov'"), (SP + "F36762", "Autorisation pour changer des fenêtres")],
     'analyse-devis-ravalement-facade': [(SP + "F36779", "Autorisation pour un ravalement"), (SP + "F33682", "Obligation d'isoler lors d'un ravalement ou d'une réfection de toiture")],
     'analyse-devis-salle-de-bain': [("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements"), (SP + "F288", "Habitat contenant de l'amiante")],
-    'analyse-devis-pompe-a-chaleur': [(SP.replace("vosdroits/", "actualites/") + "A19002", "TVA à 5,5 % pour les pompes à chaleur air/air"), (SP + "F35083", "MaPrimeRénov'")],
+    'analyse-devis-pompe-a-chaleur': [(SP.replace("vosdroits/", "actualites/") + "A19002", "TVA à 5,5 % pour les pompes à chaleur air/air"), ("https://www.ecologie.gouv.fr/politiques-publiques/coup-pouce-chauffage", "Coup de pouce chauffage (ministère)")],
     'analyse-devis-isolation': [(SP + "F33682", "Obligation d'isoler"), (SP + "F35083", "MaPrimeRénov'")],
     'analyse-devis-fosse-septique': [("https://www.assainissement-non-collectif.developpement-durable.gouv.fr/", "Portail interministériel de l'assainissement non collectif (dispositifs agréés)"), ("https://www.economie.gouv.fr/particuliers/emprunter-et-sassurer/leco-pret-taux-zero-eco-ptz-pouvez-vous-en-beneficier", "Éco-prêt à taux zéro")],
     'analyse-devis-peinture': [("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
@@ -368,6 +369,7 @@ article("guide-mentions-obligatoires-devis",
 <p>Depuis le 1<sup>er</sup> juillet 2021, un devis de travaux doit indiquer l'<strong>estimation de la quantité de déchets</strong>, les <strong>modalités d'enlèvement et de tri</strong>, les <strong>points de collecte</strong> prévus et le <strong>coût estimé</strong> de cette gestion. C'est aussi un excellent révélateur : si l'évacuation n'est pas chiffrée, elle risque de revenir en supplément.</p>
 <h2>5. Travaux de rénovation énergétique et aides</h2>
 <p>Si vous visez MaPrimeRénov', les CEE ou un éco-PTZ, le devis doit aussi mentionner la <strong>qualification RGE</strong> de l'entreprise (organisme et numéro), les <strong>caractéristiques de performance</strong> des équipements et matériaux (résistance thermique de l'isolant, coefficient de performance d'une pompe à chaleur…) et les <strong>surfaces traitées</strong>. Un oubli peut faire perdre l'aide.</p>
+<p>Pour une pompe à chaleur air-eau ou géothermique engagée depuis le 11 décembre 2026, la prime CEE demande aussi la marque, la référence et le <strong>numéro de série</strong> sur la preuve de fin de travaux, en général la facture (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222479" target="_blank" rel="noopener">arrêté du 8 décembre 2026</a>). Faites écrire au moins la marque et la référence sur le devis. MaPrimeRénov' « par geste » ne finance plus ces pompes à chaleur depuis le 10 décembre 2026.</p>
 <p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
 <h2>6. Paiement et garanties</h2>
 <ul>
@@ -458,8 +460,10 @@ JOBS = {
     "analyse-devis-pompe-a-chaleur": ("Analyse de devis de pompe à chaleur", [
         ("Comment savoir si la puissance de la pompe à chaleur est adaptée ?",
          "Demandez sur quelle base elle a été choisie. Un dimensionnement sérieux part des déperditions du logement (isolation, volume, zone climatique, température de départ des émetteurs), pas seulement de la surface habitable."),
+        ("MaPrimeRénov' finance-t-elle encore une pompe à chaleur ?",
+         "Plus pour une pompe à chaleur installée seule : l'aide « par geste » est supprimée depuis le 10 décembre 2026. La prime CEE prend le relais, avec un montant revu à la hausse pour une partie des ménages. MaPrimeRénov' reste possible dans une rénovation d'ampleur, sous conditions."),
         ("L'entreprise doit-elle être RGE ?",
-         "Oui si vous comptez sur MaPrimeRénov' ou sur une prime CEE : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes. À partir du 1er janvier 2027, pour des travaux aidés, l'entreprise qui vous facture et sous-traite la réalisation doit elle aussi être RGE."),
+         "Oui si vous comptez sur une prime CEE, ou sur MaPrimeRénov' dans une rénovation d'ampleur : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes. À partir du 1er janvier 2027, pour des travaux aidés, l'entreprise qui vous facture et sous-traite la réalisation doit elle aussi être RGE."),
     ]),
     "analyse-devis-isolation": ("Analyse de devis d'isolation", [
         ("Quelle résistance thermique doit figurer sur un devis d'isolation des combles ?",
@@ -500,7 +504,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fourchettes_
 for _s in [k for k in list(PAGE_UPDATED)] + ["analyse-devis-veranda", "analyse-devis-piscine", "analyse-devis-poele", "analyse-devis-electricite", "analyse-devis-pompe-a-chaleur", "analyse-devis-extension", "analyse-devis-ravalement-facade", "analyse-devis-cuisine", "votre-cas", "guide-tva-travaux-renovation"]: PAGE_UPDATED[_s] = "2026-10-29"
 for _s in ["analyse-devis-poele", "analyse-devis-pompe-a-chaleur"]: PAGE_UPDATED[_s] = "2026-11-01"
 PAGE_UPDATED["analyse-devis-isolation"] = "2026-12-01"
-PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2026-12-22"
+PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2027-01-01"
 def _fmt(n): return f"{n:,}".replace(",", " ")
 def fourch_html(slug):
     rows = FOURCH.get(slug)
@@ -914,6 +918,77 @@ article("guide-lave-linge-seche-linge-salle-de-bain",
 <p style="font-size: 15px !important; color: #5b6784 !important;">Article d'information générale, à jour au 1er décembre 2026, qui ne remplace pas l'étude d'un électricien sur place. Sources : Promotelec (normes électriques de la salle de bains ; brochure NF C 15-100 ; volumes d'une douche sans receveur) ; Legrand (norme en salle de bain, circuits lave-linge et sèche-linge) ; Nicoll (DTU 60.11) ; Que Choisir (choisir son sèche-linge) ; Agence qualité construction (fiche VMC simple flux) ; ADEME (entretien du linge) ; INRS (repérage amiante avant travaux) ; entreprendre.service-public.gouv.fr (TVA des travaux de rénovation).</p>''', 6, date="2026-12-01")
 
 
+# ---------- Guide sol maison ancienne humide (2027-01-01)
+article("guide-refaire-sol-maison-ancienne-humide",
+ "Refaire le sol d'une maison ancienne humide : le devis",
+ "Refaire le sol d'une maison ancienne humide : ce que le devis doit prévoir",
+ "Refaire le sol d'une maison ancienne humide : dalle sur terre-plein ou vide sanitaire, remontées capillaires, chape à la chaux. Ce que le devis doit prévoir.",
+ "Pour refaire le sol d'une maison ancienne humide, on ne commence pas par le revêtement : on commence par savoir d'où vient l'eau. Un devis qui propose une dalle béton et un carrelage sans un mot sur l'humidité peut vous engager dans un sol qui ne règle rien.",
+ '''<h2>Pourquoi le sol d'une maison ancienne n'est pas celui d'une maison récente</h2>
+<p>Les murs et les sols d'une maison ancienne sont posés directement sur la terre, sans la coupure d'étanchéité qu'on met aujourd'hui. Le bâti ancien compte sur un principe simple : l'eau qui entre doit pouvoir ressortir. On dit qu'il est « perspirant ». Le parc naturel régional du Gâtinais français le résume ainsi : si vous bloquez l'eau, elle ressortira en plus forte concentration ailleurs.</p>
+<p>Un sol étanche change ce jeu. Les fiches des parcs naturels régionaux (Gâtinais français, Loire-Anjou-Touraine) citent les dalles béton et les carreaux ciment parmi les matériaux qui modifient la façon dont le sol gère l'humidité. Retirer une dalle ciment, à l'inverse, laisse parfois la maçonnerie sécher.</p>
+<p>Je ne dis pas que toute dalle béton est à proscrire. Je dis qu'elle doit être choisie en connaissance de cause, et que le devis doit montrer que l'entreprise a regardé le bâtiment.</p>
+<h2>D'où vient l'humidité de mon sol ?</h2>
+<p>C'est la première question, et elle se pose avant de chiffrer quoi que ce soit. Les fiches des parcs citent plusieurs origines possibles.</p>
+<ul>
+<li>Les remontées capillaires : l'eau du sol monte dans la maçonnerie, surtout quand les pierres touchent la terre.</li>
+<li>Des abords imperméabilisés : une terrasse, un trottoir ou une allée en ciment collés à la façade retiennent l'eau au pied des murs.</li>
+<li>Des gouttières bouchées ou cassées qui déversent l'eau contre le mur.</li>
+<li>Une fuite de canalisation, une inondation passée, ou une nappe proche.</li>
+<li>Une ventilation bouchée, par exemple celle d'une cave ou d'un vide sanitaire.</li>
+</ul>
+<p>Le parc Loire-Anjou-Touraine recommande de partir d'un diagnostic précis, et celui du Gâtinais d'agir d'abord sur l'origine de l'humidité. Si le devis de sol ne parle jamais de ces causes, je le considère comme incomplet. Un conseiller France Rénov' ou un artisan spécialisé dans le bâti ancien peut vous aider à poser ce diagnostic.</p>
+<h2>Dalle sur terre-plein ou vide sanitaire : quelle différence pour le devis ?</h2>
+<p><strong>Sol sur terre-plein.</strong> Le sol repose sur la terre. Le devis doit décrire ce qu'il y a sous le revêtement : terrassement, couche de cailloux, film, dalle ou chape. Le parc Loire-Anjou-Touraine conseille en principe un hérisson ventilé ou un drain intérieur contre les remontées d'humidité, surtout en zone humide ou inondable. Il précise que ce hérisson demande un soin particulier.</p>
+<p><strong>Plancher sur vide sanitaire ou cave.</strong> Le sol est un plancher, souvent en bois, au-dessus d'un espace vide. Ici, la même fiche demande de conserver impérativement la ventilation du vide sanitaire ou de la cave. Un devis qui propose de la boucher pour « gagner en chaleur » me fait tiquer. Pour l'isolation, elle indique que, sur un vide inaccessible, isoler par le dessus est la solution la plus pertinente.</p>
+<p>Précisez donc à l'entreprise de quel cas il s'agit avant qu'elle chiffre. Le prix, les matériaux et les risques ne sont pas les mêmes.</p>
+<div class="note"><p><strong>À savoir :</strong> sur un plancher bois, c'est l'humidité qui attaque le bois. Le parc Loire-Anjou-Touraine signale la mérule, les termites et les insectes du bois parmi les points à surveiller quand le bois dépasse environ 20 % d'humidité. Si vous voyez du bois noirci, friable ou une odeur de champignon, faites examiner le plancher avant de le recouvrir.</p></div>
+<h2>Hérisson ventilé, chape à la chaux : de quoi parle-t-on ?</h2>
+<p>Le hérisson est une couche de cailloux posée sous le sol. « Ventilé » veut dire qu'on y fait circuler de l'air. D'après la fiche du parc Loire-Anjou-Touraine, on y prévoit un drain environ tous les 80 cm et deux bouches grillagées. Le schéma du parc du Gâtinais ajoute, au-dessus, un géotextile, une forme isolante en béton de chaux avec granulat, puis un revêtement perspirant. Ce sont des principes, pas des plans à recopier : chaque maison demande son étude.</p>
+<p>La chaux sert ici parce qu'elle laisse passer la vapeur d'eau. Les fiches citent la chape chaux-chanvre, dont les matériaux sont très perméables à la vapeur. Elle met aussi longtemps à sécher. Un chantier qui promet une chape chaux en trois jours avant le carrelage ne m'inspire pas confiance : demandez le temps de séchage prévu.</p>
+<h2>Carrelage, résine, parquet : puis-je tout poser sur une chape à la chaux ?</h2>
+<p>Pas sans précaution. Le revêtement doit rester compatible avec le choix perspirant du dessous. Le parc du Gâtinais demande des revêtements « perspirants » en priorité, et le parc Loire-Anjou-Touraine conseille de n'utiliser les matériaux imperméables qu'avec beaucoup de prudence, parce que le parcours de l'humidité doit rester maîtrisé.</p>
+<p>Concrètement, posez ces questions à l'artisan avant de signer :</p>
+<ul>
+<li>Quel revêtement prévoyez-vous, et pourquoi convient-il sur ce support ?</li>
+<li>Par où l'humidité du sol va-t-elle s'évacuer une fois le sol fini ?</li>
+<li>Le carreleur, le maçon et l'éventuel plombier ont-ils chacun leur lot, et qui garantit l'ensemble ?</li>
+</ul>
+<h2>Ce que le devis doit prévoir pour un sol en maison ancienne humide</h2>
+<p>Voici ma check-list. Si plusieurs lignes manquent, demandez un devis complété avant d'accepter quoi que ce soit.</p>
+<ul>
+<li>Un constat écrit de l'état actuel : type de sol existant, humidité, origine supposée.</li>
+<li>La démolition ou la dépose, avec l'évacuation des gravats. Le devis doit dire si l'ancienne dalle est retirée ou conservée.</li>
+<li>Le terrassement et la couche de cailloux, avec l'épaisseur et le matériau.</li>
+<li>Le drainage ou la ventilation prévus, avec le nombre de bouches et leur emplacement.</li>
+<li>La nature de la dalle ou de la chape, et le temps de séchage avant la pose du revêtement.</li>
+<li>L'isolation éventuelle, et le type de matériau choisi. Un frein-vapeur laisse passer un peu de vapeur, un pare-vapeur non : le parc Loire-Anjou-Touraine juge le premier mieux adapté au bâti ancien.</li>
+<li>La reprise des plinthes, des seuils, des portes et des installations qui traversent le sol.</li>
+<li>Le traitement des abords si la cause est à l'extérieur : gouttières, terrasse collée à la façade, drainage périphérique.</li>
+</ul>
+<p>Le sol touche aussi à la tuyauterie et parfois à l'électricité encastrée : regardez comment ces postes sont traités, comme sur la <a href="guide-oublis-devis-salle-de-bain.html">liste des oublis d'un devis de salle de bain</a>. Pour les mentions que tout devis doit porter, voyez <a href="guide-mentions-obligatoires-devis.html">les mentions obligatoires d'un devis de travaux</a>.</p>
+<h2>Les pièges que je vois venir sur ce type de devis</h2>
+<ul>
+<li>Une dalle béton et un carrelage « comme partout », sans mot sur l'eau.</li>
+<li>Un chauffage mis en route tout de suite. Le parc Loire-Anjou-Touraine recommande d'assécher la maçonnerie avant de chauffer l'air intérieur.</li>
+<li>La ventilation du vide sanitaire supprimée pour isoler.</li>
+<li>Un forfait « remise à niveau du sol » sans épaisseurs, sans matériaux, sans temps de séchage.</li>
+<li>Une garantie qui ne dit rien si l'humidité revient. Le devis doit préciser ce que l'entreprise garantit et ce qui reste à votre charge.</li>
+</ul>
+<p>Sur le prix, je ne donne pas de fourchette : elle varie trop avec l'épaisseur de terrassement, l'accès et les matériaux. Comparez deux devis poste par poste, comme l'explique <a href="guide-negocier-devis-travaux.html">le guide pour négocier un devis</a>, plutôt que sur le total.</p>
+<p>Vous n'avez pas encore de devis et vous hésitez entre dalle, plancher et chape ? La page <a href="avis-avant-travaux.html">avis avant travaux</a> explique comment me soumettre votre projet à ce stade.</p>
+<h2>Ce que je vérifie sur un devis de sol en maison ancienne</h2>
+<ul>
+<li>La cause de l'humidité est identifiée ou au moins discutée par écrit.</li>
+<li>Le type de sol (terre-plein ou plancher sur vide) est nommé, avec les épaisseurs et les matériaux.</li>
+<li>La ventilation existante est conservée, ou remplacée par un dispositif décrit.</li>
+<li>Le revêtement est compatible avec le support, et le temps de séchage est indiqué.</li>
+<li>Les abords et les gouttières sont traités si l'eau vient de l'extérieur.</li>
+<li>Les lots et les garanties sont nets entre les corps de métier.</li>
+</ul>
+<p style="font-size: 15px !important; color: #5b6784 !important;">Article d'information générale, à jour au 1er janvier 2027, qui ne remplace pas le diagnostic d'un professionnel sur place. Sources : parc naturel régional du Gâtinais français (« Se méfier de l'eau qui dort », fiche n° 6 sur la gestion de l'eau dans le bâti ancien, hébergée par culture.gouv.fr) ; parc naturel régional Loire-Anjou-Touraine (fiche n° 5 « Traiter l'humidité » et fiche n° 8 « Du sol au plafond »).</p>''', 6, date="2027-01-01")
+
+
 # ---------- Pages Méthode et Engagements
 # ---------- Nouveaux guides (tools/nouveaux_guides.py)
 FAQS.update(NG.GUIDE_FAQS)
@@ -1015,9 +1090,13 @@ page("analyse-devis-pompe-a-chaleur",
 <li><b>La mise en service</b> : tirage au vide, contrôle d'étanchéité, réglages.</li>
 <li>Pour une pompe à chaleur air-eau : le raccordement au circuit existant, le désembouage éventuel et la régulation.</li></ul>
 <h2>Les aides et la qualification RGE</h2>
-<p>Pour bénéficier des aides à la rénovation énergétique (MaPrimeRénov', primes CEE), l'entreprise doit être qualifiée RGE pour ces travaux : vérifiez-le sur france-renov.gouv.fr. Si une prime est déduite sur le devis, son montant et son origine doivent être indiqués clairement.</p>
+<p>Pour bénéficier des aides à la rénovation énergétique (prime CEE, ou MaPrimeRénov' dans une rénovation d'ampleur), l'entreprise doit être qualifiée RGE pour ces travaux : vérifiez-le sur france-renov.gouv.fr. Si une prime est déduite sur le devis, son montant et son origine doivent être indiqués clairement.</p>
 <p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
-<ul><li><b>Prime CEE « Coup de pouce chauffage »</b> : depuis le 1<sup>er</sup> septembre 2026, le modèle de pompe à chaleur doit en plus être agréé par l'État. Demandez la référence exacte sur le devis et vérifiez-la (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19057" target="_blank" rel="noopener">service-public</a>).</li>
+<ul><li><b>MaPrimeRénov' « par geste »</b> : c'est fini pour les pompes à chaleur air-eau et géothermiques depuis le 10 décembre 2026 (<a href="https://www.ecologie.gouv.fr/politiques-publiques/coup-pouce-chauffage" target="_blank" rel="noopener">ministère</a>). Une pompe à chaleur installée seule passe maintenant par la prime CEE. Si votre devis déduit encore MaPrimeRénov', demandez à l'entreprise sur quel dossier elle s'appuie.</li>
+<li><b>Prime CEE plus élevée</b> : pour des travaux engagés depuis le 11 décembre 2026, si la pompe à chaleur remplace une chaudière au gaz, au fioul ou au charbon dans votre résidence principale. Le supplément dépend de vos revenus, avec une nouvelle catégorie « revenus intermédiaires ». Les revenus supérieurs gardent l'ancien calcul.</li>
+<li><b>Dossier déjà déposé à l'Anah</b> : il sera instruit, mais il bloque la nouvelle prime CEE tant qu'il n'est pas refusé ou retiré. Si vos travaux n'étaient pas engagés le 11 décembre, parlez-en à un conseiller France Rénov' avant de signer.</li>
+<li><b>Numéro de série</b> : pour la prime CEE, la preuve de fin de travaux (en général la facture) doit indiquer la marque, la référence et le numéro de série de la pompe à chaleur (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222479" target="_blank" rel="noopener">arrêté du 8 décembre 2026</a>). Vérifiez-les avant de régler le solde.</li>
+<li><b>Prime CEE « Coup de pouce chauffage »</b> : depuis le 1<sup>er</sup> septembre 2026, le modèle de pompe à chaleur doit en plus être agréé par l'État. Demandez la référence exacte sur le devis et vérifiez-la (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19057" target="_blank" rel="noopener">service-public</a>).</li>
 <li><b>Offre intégrée air-eau</b> : disponible depuis le 17 novembre 2026, sous conditions, notamment de revenus (ménages modestes et très modestes, en maison individuelle). Elle ne se cumule pas avec MaPrimeRénov' (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19085" target="_blank" rel="noopener">service-public</a>).</li>
 <li><b>Pompe à chaleur hybride</b> : sa fiche de prime CEE (BAR-TH-159) est supprimée depuis le 25 novembre 2026 (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129394" target="_blank" rel="noopener">arrêté du 20 novembre 2026</a>). Une opération engagée avant cette date peut rester éligible sous conditions : faites confirmer toute prime déduite.</li></ul>
 <p>Dans une maison, attention à la rénovation d'ampleur (MaPrimeRénov' Parcours accompagné) : depuis le 1<sup>er</sup> septembre 2026, l'aide n'est plus accordée si un chauffage au gaz est conservé après les travaux. Une pompe à chaleur ajoutée à côté d'une chaudière gaz maintenue, ou une pompe à chaleur hybride gaz, peut donc faire perdre l'aide de tout le projet. Vérifiez ce point avec votre conseiller France Rénov' avant de signer.</p>
