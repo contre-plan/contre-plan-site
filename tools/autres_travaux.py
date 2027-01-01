@@ -38,14 +38,14 @@ SECTIONS = [
    "Remplacement chauffe-eau 200 L, fourniture et pose : 1 450 € TTC.", "la marque, la référence, et le détail entre fourniture, pose et accessoires.",
    "Depuis le 1er septembre 2026, MaPrimeRénov' « par geste » ne finance plus un chauffe-eau thermodynamique. Une prime CEE peut rester possible."),
   ("carrelage", "Carrelage", [
-    "<b>La préparation du support</b> : dépose, ragréage avec son épaisseur, primaire.",
+    "<b>La préparation du support</b> : dépose, ragréage avec son épaisseur, primaire. Dans une maison ancienne humide, voir <a href=\"guide-refaire-sol-maison-ancienne-humide.html\">ce que le devis doit prévoir pour le sol</a>.",
     "<b>Les chutes</b>, visibles sur le devis et pas cachées dans la surface.",
     "<b>La référence du carrelage</b>, ou un prix de fourniture plafond si vous choisissez plus tard.",
     "<b>L'étanchéité</b> chiffrée à part en zone de douche."],
    "Pose carrelage 45 m², fourniture et pose : 3 600 € TTC.", "les quantités séparées pour la préparation, la fourniture, la pose et les plinthes.", ""),
   ("parquet", "Parquet", [
     "<b>Le mode de pose</b> : flottante, collée ou clouée. Chacun a sa norme.",
-    "<b>L'humidité du support</b> : une mesure est-elle prévue avant la pose ?",
+    "<b>L'humidité du support</b> : une mesure est-elle prévue avant la pose ? Sur un sol de maison ancienne, commencez par <a href=\"guide-refaire-sol-maison-ancienne-humide.html\">chercher d'où vient l'humidité</a>.",
     "<b>La sous-couche</b> et sa référence. En appartement, la copropriété impose souvent une performance acoustique.",
     "<b>Les plinthes, les seuils et la découpe des portes</b> si le sol monte."],
    "Pose parquet chêne contrecollé 45 m², préparation du sol comprise : 3 900 € TTC.", "ce que contient la « préparation » : ragréage, mesure d'humidité, dépose ?",
