@@ -203,7 +203,7 @@ FAQS = {
 UPDATED = {'guide-artisan-retard-chantier-que-faire': "2026-11-11", 'guide-acompte-paiement-devis-travaux': "2026-10-26", 'guide-bien-demander-ses-devis': "2026-10-26", 'guide-mentions-obligatoires-devis': "2026-10-26", 'guide-oublis-devis-salle-de-bain': "2026-10-26", 'guide-reception-travaux-reserves': "2026-10-26", 'guide-tva-travaux-renovation': "2026-10-26"}
 for _s in ['guide-tva-travaux-renovation','guide-mentions-obligatoires-devis','guide-reception-travaux-reserves','guide-verifier-assurance-decennale','guide-negocier-devis-travaux','guide-depassement-devis-travaux-supplementaires','guide-annuler-devis-signe-retractation']:
     UPDATED[_s] = "2026-10-27"  # relecture et corrections du 27/10/2026
-UPDATED['guide-mentions-obligatoires-devis'] = "2026-12-01"
+UPDATED['guide-mentions-obligatoires-devis'] = "2027-01-01"
 SANS_CTA_HAUT = {"guide-constat-retard-chantier", "guide-artisan-retard-chantier-que-faire", "guide-artisan-injoignable-apres-acompte", "guide-reception-travaux-reserves"}  # chantier déjà en cours : pas d'appel « devis »
 GUIDE_CTA_HAUT = '<p class="cp-guide-cta">Vous avez déjà un devis ? Je le relis ligne par ligne : 29 €, rapport sous 48 h. <a href="commander.html" data-goatcounter-click="clic-guide-haut">Faire analyser mon devis →</a></p>\n'
 AUTEUR = "Rédigé par <a href=\"methode.html\">Arthur Demange, ingénieur BTP</a> (diplômé de l'ESITC de Metz, 10 ans dans le BTP, stages et jobs d'été compris, environ 1 000 devis lus)"
@@ -231,7 +231,7 @@ LINKS = {
     'analyse-devis-fenetres': [(SP + "F35083", "MaPrimeRénov'"), (SP + "F36762", "Autorisation pour changer des fenêtres")],
     'analyse-devis-ravalement-facade': [(SP + "F36779", "Autorisation pour un ravalement"), (SP + "F33682", "Obligation d'isoler lors d'un ravalement ou d'une réfection de toiture")],
     'analyse-devis-salle-de-bain': [("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements"), (SP + "F288", "Habitat contenant de l'amiante")],
-    'analyse-devis-pompe-a-chaleur': [(SP.replace("vosdroits/", "actualites/") + "A19002", "TVA à 5,5 % pour les pompes à chaleur air/air"), (SP + "F35083", "MaPrimeRénov'")],
+    'analyse-devis-pompe-a-chaleur': [(SP.replace("vosdroits/", "actualites/") + "A19002", "TVA à 5,5 % pour les pompes à chaleur air/air"), ("https://www.ecologie.gouv.fr/politiques-publiques/coup-pouce-chauffage", "Coup de pouce chauffage (ministère)")],
     'analyse-devis-isolation': [(SP + "F33682", "Obligation d'isoler"), (SP + "F35083", "MaPrimeRénov'")],
     'analyse-devis-fosse-septique': [("https://www.assainissement-non-collectif.developpement-durable.gouv.fr/", "Portail interministériel de l'assainissement non collectif (dispositifs agréés)"), ("https://www.economie.gouv.fr/particuliers/emprunter-et-sassurer/leco-pret-taux-zero-eco-ptz-pouvez-vous-en-beneficier", "Éco-prêt à taux zéro")],
     'analyse-devis-peinture': [("https://entreprendre.service-public.gouv.fr/vosdroits/F23568", "TVA des travaux dans les logements")],
@@ -369,6 +369,7 @@ article("guide-mentions-obligatoires-devis",
 <p>Depuis le 1<sup>er</sup> juillet 2021, un devis de travaux doit indiquer l'<strong>estimation de la quantité de déchets</strong>, les <strong>modalités d'enlèvement et de tri</strong>, les <strong>points de collecte</strong> prévus et le <strong>coût estimé</strong> de cette gestion. C'est aussi un excellent révélateur : si l'évacuation n'est pas chiffrée, elle risque de revenir en supplément.</p>
 <h2>5. Travaux de rénovation énergétique et aides</h2>
 <p>Si vous visez MaPrimeRénov', les CEE ou un éco-PTZ, le devis doit aussi mentionner la <strong>qualification RGE</strong> de l'entreprise (organisme et numéro), les <strong>caractéristiques de performance</strong> des équipements et matériaux (résistance thermique de l'isolant, coefficient de performance d'une pompe à chaleur…) et les <strong>surfaces traitées</strong>. Un oubli peut faire perdre l'aide.</p>
+<p>Pour une pompe à chaleur air-eau ou géothermique engagée depuis le 11 décembre 2026, la prime CEE demande aussi la marque, la référence et le <strong>numéro de série</strong> sur la preuve de fin de travaux, en général la facture (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222479" target="_blank" rel="noopener">arrêté du 8 décembre 2026</a>). Faites écrire au moins la marque et la référence sur le devis. MaPrimeRénov' « par geste » ne finance plus ces pompes à chaleur depuis le 10 décembre 2026.</p>
 <p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
 <h2>6. Paiement et garanties</h2>
 <ul>
@@ -459,8 +460,10 @@ JOBS = {
     "analyse-devis-pompe-a-chaleur": ("Analyse de devis de pompe à chaleur", [
         ("Comment savoir si la puissance de la pompe à chaleur est adaptée ?",
          "Demandez sur quelle base elle a été choisie. Un dimensionnement sérieux part des déperditions du logement (isolation, volume, zone climatique, température de départ des émetteurs), pas seulement de la surface habitable."),
+        ("MaPrimeRénov' finance-t-elle encore une pompe à chaleur ?",
+         "Plus pour une pompe à chaleur installée seule : l'aide « par geste » est supprimée depuis le 10 décembre 2026. La prime CEE prend le relais, avec un montant revu à la hausse pour une partie des ménages. MaPrimeRénov' reste possible dans une rénovation d'ampleur, sous conditions."),
         ("L'entreprise doit-elle être RGE ?",
-         "Oui si vous comptez sur MaPrimeRénov' ou sur une prime CEE : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes. À partir du 1er janvier 2027, pour des travaux aidés, l'entreprise qui vous facture et sous-traite la réalisation doit elle aussi être RGE."),
+         "Oui si vous comptez sur une prime CEE, ou sur MaPrimeRénov' dans une rénovation d'ampleur : la qualification RGE est obligatoire pour ces travaux. Vérifiez-la sur france-renov.gouv.fr, et vérifiez aussi que l'entreprise détient l'attestation de capacité pour manipuler les fluides frigorigènes. À partir du 1er janvier 2027, pour des travaux aidés, l'entreprise qui vous facture et sous-traite la réalisation doit elle aussi être RGE."),
     ]),
     "analyse-devis-isolation": ("Analyse de devis d'isolation", [
         ("Quelle résistance thermique doit figurer sur un devis d'isolation des combles ?",
@@ -501,7 +504,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fourchettes_
 for _s in [k for k in list(PAGE_UPDATED)] + ["analyse-devis-veranda", "analyse-devis-piscine", "analyse-devis-poele", "analyse-devis-electricite", "analyse-devis-pompe-a-chaleur", "analyse-devis-extension", "analyse-devis-ravalement-facade", "analyse-devis-cuisine", "votre-cas", "guide-tva-travaux-renovation"]: PAGE_UPDATED[_s] = "2026-10-29"
 for _s in ["analyse-devis-poele", "analyse-devis-pompe-a-chaleur"]: PAGE_UPDATED[_s] = "2026-11-01"
 PAGE_UPDATED["analyse-devis-isolation"] = "2026-12-01"
-PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2026-12-22"
+PAGE_UPDATED["analyse-devis-pompe-a-chaleur"] = "2027-01-01"
 def _fmt(n): return f"{n:,}".replace(",", " ")
 def fourch_html(slug):
     rows = FOURCH.get(slug)
@@ -1087,9 +1090,13 @@ page("analyse-devis-pompe-a-chaleur",
 <li><b>La mise en service</b> : tirage au vide, contrôle d'étanchéité, réglages.</li>
 <li>Pour une pompe à chaleur air-eau : le raccordement au circuit existant, le désembouage éventuel et la régulation.</li></ul>
 <h2>Les aides et la qualification RGE</h2>
-<p>Pour bénéficier des aides à la rénovation énergétique (MaPrimeRénov', primes CEE), l'entreprise doit être qualifiée RGE pour ces travaux : vérifiez-le sur france-renov.gouv.fr. Si une prime est déduite sur le devis, son montant et son origine doivent être indiqués clairement.</p>
+<p>Pour bénéficier des aides à la rénovation énergétique (prime CEE, ou MaPrimeRénov' dans une rénovation d'ampleur), l'entreprise doit être qualifiée RGE pour ces travaux : vérifiez-le sur france-renov.gouv.fr. Si une prime est déduite sur le devis, son montant et son origine doivent être indiqués clairement.</p>
 <p>À partir du 1<sup>er</sup> janvier 2027, pour des travaux aidés, une entreprise qui vous facture et confie la réalisation à un sous-traitant doit elle aussi être RGE (loi du 30 juin 2025). La sous-traitance est limitée à deux rangs depuis le 1<sup>er</sup> janvier 2026 : demandez avant de signer qui réalisera les travaux. <a href="https://entreprendre.service-public.gouv.fr/actualites/A18356" target="_blank" rel="noopener">Détail sur service-public</a>.</p>
-<ul><li><b>Prime CEE « Coup de pouce chauffage »</b> : depuis le 1<sup>er</sup> septembre 2026, le modèle de pompe à chaleur doit en plus être agréé par l'État. Demandez la référence exacte sur le devis et vérifiez-la (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19057" target="_blank" rel="noopener">service-public</a>).</li>
+<ul><li><b>MaPrimeRénov' « par geste »</b> : c'est fini pour les pompes à chaleur air-eau et géothermiques depuis le 10 décembre 2026 (<a href="https://www.ecologie.gouv.fr/politiques-publiques/coup-pouce-chauffage" target="_blank" rel="noopener">ministère</a>). Une pompe à chaleur installée seule passe maintenant par la prime CEE. Si votre devis déduit encore MaPrimeRénov', demandez à l'entreprise sur quel dossier elle s'appuie.</li>
+<li><b>Prime CEE plus élevée</b> : pour des travaux engagés depuis le 11 décembre 2026, si la pompe à chaleur remplace une chaudière au gaz, au fioul ou au charbon dans votre résidence principale. Le supplément dépend de vos revenus, avec une nouvelle catégorie « revenus intermédiaires ». Les revenus supérieurs gardent l'ancien calcul.</li>
+<li><b>Dossier déjà déposé à l'Anah</b> : il sera instruit, mais il bloque la nouvelle prime CEE tant qu'il n'est pas refusé ou retiré. Si vos travaux n'étaient pas engagés le 11 décembre, parlez-en à un conseiller France Rénov' avant de signer.</li>
+<li><b>Numéro de série</b> : pour la prime CEE, la preuve de fin de travaux (en général la facture) doit indiquer la marque, la référence et le numéro de série de la pompe à chaleur (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055222479" target="_blank" rel="noopener">arrêté du 8 décembre 2026</a>). Vérifiez-les avant de régler le solde.</li>
+<li><b>Prime CEE « Coup de pouce chauffage »</b> : depuis le 1<sup>er</sup> septembre 2026, le modèle de pompe à chaleur doit en plus être agréé par l'État. Demandez la référence exacte sur le devis et vérifiez-la (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19057" target="_blank" rel="noopener">service-public</a>).</li>
 <li><b>Offre intégrée air-eau</b> : disponible depuis le 17 novembre 2026, sous conditions, notamment de revenus (ménages modestes et très modestes, en maison individuelle). Elle ne se cumule pas avec MaPrimeRénov' (<a href="https://www.service-public.gouv.fr/particuliers/actualites/A19085" target="_blank" rel="noopener">service-public</a>).</li>
 <li><b>Pompe à chaleur hybride</b> : sa fiche de prime CEE (BAR-TH-159) est supprimée depuis le 25 novembre 2026 (<a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055129394" target="_blank" rel="noopener">arrêté du 20 novembre 2026</a>). Une opération engagée avant cette date peut rester éligible sous conditions : faites confirmer toute prime déduite.</li></ul>
 <p>Dans une maison, attention à la rénovation d'ampleur (MaPrimeRénov' Parcours accompagné) : depuis le 1<sup>er</sup> septembre 2026, l'aide n'est plus accordée si un chauffage au gaz est conservé après les travaux. Une pompe à chaleur ajoutée à côté d'une chaudière gaz maintenue, ou une pompe à chaleur hybride gaz, peut donc faire perdre l'aide de tout le projet. Vérifiez ce point avec votre conseiller France Rénov' avant de signer.</p>
