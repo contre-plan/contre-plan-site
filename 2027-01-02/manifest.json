@@ -1,0 +1,53 @@
+{
+ "date": "2027-01-02",
+ "episode": 77,
+ "sujet": "Deux devis, un écart de prix : la ligne qui manque au moins cher (dépose et évacuation), traduction des phrases d'artisan",
+ "vente": false,
+ "titre": "Deux devis, deux prix : où est passée la ligne ?",
+ "tiktok_text": "Moins cher ? Il manque peut-être une ligne. Chiffres d'illustration.\n\nDeux devis pour la même douche. Le premier affiche 5 400 € avec la dépose et l'évacuation des gravats à 900 €. Le second affiche 4 500 € et ne dit rien de la dépose. Ces 900 € ne sont pas une remise, c'est une ligne qui manque. Elle peut revenir en supplément pendant le chantier.\n\nMettez les devis côte à côte et alignez les postes un par un. Pour chaque ligne absente chez l'un, demandez un prix ou une exclusion écrite. Un devis doit donner le décompte détaillé de chaque prestation, en quantité et en prix unitaire (service-public.gouv.fr). La règle à retenir : comparez les lignes avant les totaux.\n\nEnregistrez ce post pour le relire avant de signer votre prochain devis. Prochain épisode : « En option » sur un devis, obligatoire ou facultatif ? Abonnez-vous pour ne pas rater l'épisode suivant. Deux devis, deux prix ? Comparez-les gratuitement poste par poste : lien en bio.\n\n#devistravaux #renovationmaison #travaux #comparerdevis #artisan",
+ "instagram_text": null,
+ "tiktok_images": [
+  "tk1.jpg",
+  "tk2.jpg",
+  "tk3.jpg",
+  "tk4.jpg",
+  "tk5.jpg",
+  "tk6.jpg"
+ ],
+ "instagram_images": [
+  "igj1.jpg",
+  "igj2.jpg",
+  "igj3.jpg",
+  "igj4.jpg",
+  "igj5.jpg",
+  "igj6.jpg"
+ ],
+ "reel": null,
+ "cover": "cover.jpg",
+ "story": "story.jpg",
+ "note": 9,
+ "note_relecteur": null,
+ "note_gemini": null,
+ "exactitude": 2,
+ "conformite": 1,
+ "tiktok_format": "carrousel",
+ "format": "traduction",
+ "note_detail": "accroche 2/2, une idée par slide 2/2, clarté 1,5/2, exactitude 2/2, conformité 1/1, envie d'enregistrer 0,5/1",
+ "accroche_type": "contre-pied",
+ "point_faible": "slide 2 : « A » et « B » peu explicites, sujet proche de #68 (trois devis) et #30",
+ "slides_resume": [
+  "Moins cher ? Il manque une ligne.",
+  "Un devis la chiffre, l'autre se tait",
+  "Deux phrases à traduire",
+  "Le vrai prix se voit au solde",
+  "Avant de choisir le moins cher",
+  "Comparez les lignes avant les totaux."
+ ],
+ "regle_verifiee": "Décompte détaillé de chaque prestation en quantité et en prix unitaire : service-public.gouv.fr A16830 (vérifiée le 16/10/2026), lu ce jour, cité seulement dans la bio – Gemini : non disponible",
+ "reprise": null,
+ "source_idee": "https://app.notion.com/p/4411766a7d4a81ff8df9f343d0654172",
+ "reponses": [],
+ "voix_off": null,
+ "youtube": null,
+ "pinterest": null
+}
